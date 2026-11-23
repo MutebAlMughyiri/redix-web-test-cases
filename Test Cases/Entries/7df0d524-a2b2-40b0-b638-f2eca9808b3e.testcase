@@ -1,0 +1,17 @@
+{
+  "order" : "zz",
+  "description" : "Entries shows when each entry was recorded, and Columns hides a column, kept when the page opens again, and shows it back",
+  "expectedResult" : "Each row and the entry's panel show the time the entry was recorded; a column unticked in Columns leaves the list once the menu closes, stays hidden when the page opens again, and ticked comes back",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 24-11-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 24-11-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-019",
+  "testData" : "",
+  "preConditions" : ""
+}

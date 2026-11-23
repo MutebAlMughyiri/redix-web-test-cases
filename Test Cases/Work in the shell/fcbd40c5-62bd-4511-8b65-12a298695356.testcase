@@ -1,7 +1,7 @@
 {
   "order" : "v",
   "description" : "My account in the status bar opens My history, Shared settings and Sign out",
-  "expectedResult" : "The top bar holds no Sign out; the person's name at the status bar's end opens My history, Shared settings and Sign out; My history opens its tab and closes the menu; Sign out signs out",
+  "expectedResult" : "The top bar holds no Sign out; «حسابي» (My account) at the status bar's end, its menu naming the person, opens My history, Shared settings and Sign out; My history opens its tab and closes the menu; Sign out signs out",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
