@@ -1,7 +1,7 @@
 {
   "order" : "zz",
-  "description" : "Entries shows when each entry was recorded, and Columns hides a column, kept when the page opens again, and shows it back",
-  "expectedResult" : "Each row and the entry's panel show the time the entry was recorded; a column unticked in Columns leaves the list once the menu closes, stays hidden when the page opens again, and ticked comes back",
+  "description" : "Entries shows when each entry was entered, and Columns hides a column, kept when the page opens again, and shows it back",
+  "expectedResult" : "Each row and the entry's panel show «وقت الإدخال», the day and time the entry was entered; a column unticked in Columns leaves the list once the menu closes, stays hidden when the page opens again, and ticked comes back",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
