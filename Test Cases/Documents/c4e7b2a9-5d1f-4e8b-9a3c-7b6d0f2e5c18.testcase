@@ -1,7 +1,7 @@
 {
   "order" : "n",
-  "description" : "Remove is asked first, and Add document without a file says to choose one",
-  "expectedResult" : "Remove asks before it removes and the document leaves the list; a form with no file says to choose the document's file first",
+  "description" : "Remove is asked first, and Add document without a file is stopped by the browser, the name kept",
+  "expectedResult" : "Remove asks before it removes and the document leaves the list; a form with no file is stopped by the browser, which asks the file first, and the name typed stays",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 23-11-2026 At 23:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 23-11-2026 At 23:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 25-11-2026 At 12:45:00 [Asia/Riyadh]",
   "module" : "UC-064",
   "testData" : "",
   "preConditions" : ""
