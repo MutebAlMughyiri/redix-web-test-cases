@@ -1,7 +1,7 @@
 {
   "order" : "t",
-  "description" : "Ticking one capital tick takes the other away, and Specific partners' capital opens the partners",
-  "expectedResult" : "Only the last capital tick stays ticked; the partners show under it",
+  "description" : "New user ticks each partner among the tables, seen until unticked, and has no capital tick",
+  "expectedResult" : "A partner is a table ticked like any other (redix-api #184): Partner A's tick is checked, unchecks, and there is no capital tick",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 23-11-2026 At 08:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 23-11-2026 At 08:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 25-11-2026 At 04:30:00 [Asia/Riyadh]",
   "module" : "UC-008",
   "testData" : "",
   "preConditions" : ""
