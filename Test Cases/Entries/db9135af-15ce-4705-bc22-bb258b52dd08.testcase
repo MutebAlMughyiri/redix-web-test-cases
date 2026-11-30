@@ -1,0 +1,17 @@
+{
+  "order" : "zzzu",
+  "description" : "A column's value is held to its type",
+  "expectedResult" : "A number column takes a number, which the browser holds: abc, it refuses it; a text column takes the API's columnValueMaxLength characters at most (invalidColumnValue, redix-api #107 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

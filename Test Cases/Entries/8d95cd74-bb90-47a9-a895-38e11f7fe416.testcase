@@ -1,0 +1,17 @@
+{
+  "order" : "zzzn",
+  "description" : "Add entry offers the active payment methods only",
+  "expectedResult" : "Add entry's payment methods are the ones the API's GET /projects/{project}/payment-methods/offered answers, and a disabled one is not among them, so a missing or disabled method cannot be sent (unknownPaymentMethod, redix-api #107 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

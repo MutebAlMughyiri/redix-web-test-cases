@@ -1,0 +1,17 @@
+{
+  "order" : "zzzx",
+  "description" : "Rejecting an entry with no reason is refused with its words",
+  "expectedResult" : "Reject sent with no quick reason chosen and no reason typed is refused with the words of approvals.reasonRequired, and the reason stays asked (reasonRequired, redix-api #107 R4, D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}
