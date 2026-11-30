@@ -1,0 +1,17 @@
+{
+  "order" : "zq",
+  "description" : "A person's tables are ticked among the project's own",
+  "expectedResult" : "New user's table ticks are the project's own tables, as the API's GET /projects/{project}/tables answers them, and no other, so a table not the project's cannot be sent (unknownTable, redix-api #107 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-007",
+  "testData" : "",
+  "preConditions" : ""
+}
