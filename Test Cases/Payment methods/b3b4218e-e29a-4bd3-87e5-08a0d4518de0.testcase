@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "A payment method's accounts are the project's own and no other",
+  "expectedResult" : "The accounts a method pays from are ticked among the project's own accounts only, so no account the project does not hold can be sent (unknownAccount, redix-api #107 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
