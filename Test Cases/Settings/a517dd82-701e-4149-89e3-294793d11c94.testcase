@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "My email takes an address and holds the API's longest email",
+  "expectedResult" : "My email's field is an email the browser checks, required, of the API's emailMaxLength characters at most: something that is no address, the browser refuses it (emailInvalid, redix-api #107 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}
