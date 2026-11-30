@@ -1,0 +1,17 @@
+{
+  "order" : "y",
+  "description" : "A Google account opens the shell for the account holding its email",
+  "expectedResult" : "Choosing a Google account on Google's page opens the shell for the REDIX account holding its email; an email no account holds is said on the sign-in form (redix-api #188 R2, R4); needs a real Google account, so Go's web tests prove it against a fake Google",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #188",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

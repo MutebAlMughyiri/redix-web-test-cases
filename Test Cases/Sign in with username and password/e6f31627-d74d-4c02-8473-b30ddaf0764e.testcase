@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "A return from Google the browser did not begin says it did not finish",
+  "expectedResult" : "Google's return with no sign-in begun in this browser shows the sign-in form saying «تعذّر الدخول بحساب Google. حاول مرة أخرى.» and opens nothing (redix-api #188 R5)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #188",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : "The server runs with its Google settings"
+}

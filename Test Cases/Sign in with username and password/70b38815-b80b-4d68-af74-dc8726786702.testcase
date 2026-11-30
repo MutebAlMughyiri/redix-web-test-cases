@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "The sign-in offers Google under «أو» where the instance is set up for it",
+  "expectedResult" : "Under «دخول» the form shows «أو» and Google's button «الدخول بحساب Google», which leads to /google/start, and that sends the browser to Google's page (redix-api #188 R1, R2, R7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #188",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : "The server runs with its Google settings"
+}
