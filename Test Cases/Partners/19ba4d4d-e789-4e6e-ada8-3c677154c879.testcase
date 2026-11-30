@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A partner's name is required and holds the API's longest name",
+  "expectedResult" : "New partner's name is required and takes the API's nameMaxLength characters at most: left empty, the browser refuses it (invalidName, redix-api #107 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}

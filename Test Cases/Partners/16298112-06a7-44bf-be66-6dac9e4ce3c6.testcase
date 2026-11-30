@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "A partner cannot be added while the capital item is disabled",
+  "expectedResult" : "With the project's capital item disabled, New partner is refused with the words of partners.itemNotOffered and no partner is added (itemNotOffered, redix-api #107 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-031",
+  "testData" : "",
+  "preConditions" : ""
+}
