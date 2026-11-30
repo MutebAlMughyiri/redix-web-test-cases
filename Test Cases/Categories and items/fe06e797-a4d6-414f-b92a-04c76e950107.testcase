@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "Every name in the structure is required and holds the API's longest name",
+  "expectedResult" : "A category's, an item's and a column's names are required and take the API's nameMaxLength characters at most: left empty, the browser refuses each (invalidName, redix-api #107 D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #107 D8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}
