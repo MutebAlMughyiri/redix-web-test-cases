@@ -1,0 +1,17 @@
+{
+  "order" : "d",
+  "description" : "Rename changes the template's name",
+  "expectedResult" : "A template's Rename opens with its name filled in, and the name typed replaces it in the list (UC-074, redix-api #111)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #111",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 02-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 02-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-074",
+  "testData" : "",
+  "preConditions" : ""
+}

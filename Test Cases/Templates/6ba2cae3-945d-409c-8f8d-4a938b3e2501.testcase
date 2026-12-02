@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "More info saves the project as a template",
+  "expectedResult" : "More info's Save as template opens with a hint saying what is kept and what is not; the name typed makes a template of the project's structure, listed among the person's own (UC-074, redix-api #111)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #111",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 02-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 02-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-074",
+  "testData" : "",
+  "preConditions" : ""
+}

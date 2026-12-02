@@ -1,0 +1,17 @@
+{
+  "order" : "f",
+  "description" : "A template opens in the shell with its structure only",
+  "expectedResult" : "A template's name opens it in the shell on its categories, as a project is opened, offering only the structure: no entries, no reports (UC-074, redix-api #111)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #111",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 02-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 02-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-074",
+  "testData" : "",
+  "preConditions" : ""
+}
