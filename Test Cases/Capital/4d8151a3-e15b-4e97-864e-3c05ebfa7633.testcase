@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "Money put in and taken out are entered from Add entry, and each is named by its table",
+  "expectedResult" : "The list says «Partner A (رأس المال)», and the report of the item comes to what is left",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #193 R36, R38",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 22-11-2026 At 22:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

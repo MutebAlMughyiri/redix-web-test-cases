@@ -1,0 +1,17 @@
+{
+  "order" : "rnnnnnn",
+  "description" : "Add item asks its tables, each with its name and its columns",
+  "expectedResult" : "The tables are in the order typed, each with its own set, and one taken away is not added",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R21, R22, R23",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

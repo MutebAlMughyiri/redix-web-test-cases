@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "Add table adds a partner, and one with no money in it is deleted, asked first",
+  "expectedResult" : "The table stands last in Tables, then is gone",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #193 R33",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 22-11-2026 At 23:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

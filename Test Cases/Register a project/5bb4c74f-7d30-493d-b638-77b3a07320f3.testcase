@@ -1,6 +1,6 @@
 {
   "order" : "r",
-  "description" : "A new project's name is required and it, its units and its partners hold the API's longest name",
+  "description" : "A new project's name is required and it and its units hold the API's longest name",
   "expectedResult" : "Register new project's name is required, and it, a unit's and a partner's names take the API's nameMaxLength characters at most: an empty name, the browser refuses it (invalidName, redix-api #107 D8)",
   "status" : "PENDING",
   "steps" : [],
