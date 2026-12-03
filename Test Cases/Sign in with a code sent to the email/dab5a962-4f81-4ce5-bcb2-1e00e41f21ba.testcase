@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "A person signs in with their email in any letters",
+  "expectedResult" : "redix-api #190 R16: an email signs in whatever its letters, capital or small",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#190 R16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 30-11-2026 At 04:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

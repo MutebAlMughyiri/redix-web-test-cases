@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "A wrong code is refused with the app's words",
+  "expectedResult" : "redix-api #190 R6: a wrong code is refused with the app's words and the code's form stays",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#190 R6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 21-11-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

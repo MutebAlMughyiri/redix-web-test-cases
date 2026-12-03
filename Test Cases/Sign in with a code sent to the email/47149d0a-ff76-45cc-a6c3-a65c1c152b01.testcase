@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "The sign-in form asks for an email or a mobile and nothing else",
+  "expectedResult" : "redix-api #190 R1, R3, R15: the form has its title, its hint, one field for an email or a mobile, Send sign-in code and the languages; no password, no Forgot your password and no Register new project",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 R1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 21-11-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

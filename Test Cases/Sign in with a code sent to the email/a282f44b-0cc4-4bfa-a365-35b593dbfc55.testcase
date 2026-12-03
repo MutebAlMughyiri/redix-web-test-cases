@@ -1,0 +1,17 @@
+{
+  "order" : "ynnnnnnnn",
+  "description" : "An email nobody has becomes an account when its code is typed",
+  "expectedResult" : "redix-api #190 R19: a new email signs in to the list of no projects, from which it registers one",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 R19",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

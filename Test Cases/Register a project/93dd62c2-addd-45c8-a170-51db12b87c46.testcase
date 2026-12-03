@@ -1,7 +1,7 @@
 {
   "order" : "v",
   "description" : "Rejecting a registered project asks for a reason",
-  "expectedResult" : "The admin's Reject of a registered project asks for a reason, which the browser holds: left empty, it refuses it (reasonRequired, redix-api #107 R4, D8)",
+  "expectedResult" : "redix-api #107: a rejection asks for a reason, which the browser requires",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-066",
   "testData" : "",
   "preConditions" : ""

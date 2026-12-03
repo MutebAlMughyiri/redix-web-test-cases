@@ -1,7 +1,7 @@
 {
   "order" : "t",
   "description" : "Two units of one name are refused with the API's words and what was typed stays",
-  "expectedResult" : "A registration listing a unit twice is refused with the words of register.unitNameTaken, which the browser cannot check across a list; the form keeps what was typed (unitNameTaken, redix-api #107 D8)",
+  "expectedResult" : "Two units of one name are refused with the API's words and what was typed stays",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-066",
   "testData" : "",
   "preConditions" : ""

@@ -1,7 +1,7 @@
 {
   "order" : "m",
-  "description" : "Load file lists every row a project file was refused for, and loads one it takes",
-  "expectedResult" : "A file naming an account the project lacks is refused, nothing saved, its row listed with why; a file it takes loads and says what it loaded",
+  "description" : "Import a file lists every row it was refused for, and says when there is nothing to add",
+  "expectedResult" : "UC-071, redix-api #193 R13: a file chosen is read at once; refused, every row says why in its rule's words and nothing can be imported; a file the project holds already says so",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 24-11-2026 At 00:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 24-11-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-071",
   "testData" : "",
   "preConditions" : ""

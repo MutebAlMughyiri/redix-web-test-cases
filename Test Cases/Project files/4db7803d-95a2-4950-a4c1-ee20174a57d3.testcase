@@ -1,0 +1,17 @@
+{
+  "order" : "pn",
+  "description" : "A file is imported once its preview is confirmed, and adds nothing the second time",
+  "expectedResult" : "UC-071, redix-api #193 R13: choosing a file says what it would add and adds nothing; Import adds it; imported again, there is nothing to add",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#193 R13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

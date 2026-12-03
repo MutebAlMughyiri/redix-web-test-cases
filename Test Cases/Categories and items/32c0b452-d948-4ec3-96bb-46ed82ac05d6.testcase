@@ -1,0 +1,17 @@
+{
+  "order" : "rnn",
+  "description" : "A revenue item stands among the revenue and a revenue category takes revenue types alone",
+  "expectedResult" : "redix-api #193 R18, R19: an item of a revenue type stands under Revenue; a revenue category offers the revenue types alone, an expense one the expense types",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#193 R19",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

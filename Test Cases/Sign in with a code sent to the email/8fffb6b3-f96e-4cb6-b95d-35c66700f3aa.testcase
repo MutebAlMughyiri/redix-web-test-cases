@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "The email takes the focus, then the code, and Enter does each step",
+  "expectedResult" : "redix-api #190 R14: the email's field takes the focus and Enter sends the code; the code's field takes it next and Enter signs in",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 R14",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 21-11-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

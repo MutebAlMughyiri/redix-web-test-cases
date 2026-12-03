@@ -1,0 +1,17 @@
+{
+  "order" : "yn",
+  "description" : "A mobile signs in, its code sent to the email of its account",
+  "expectedResult" : "redix-api #190 R16: a mobile an account holds signs in; its code goes to the email, which the form does not name",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 R16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

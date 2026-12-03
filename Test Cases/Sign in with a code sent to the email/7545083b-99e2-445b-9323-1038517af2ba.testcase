@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "The right code opens the shell, its parts arriving",
+  "expectedResult" : "AC-01.1, redix-api #190 R1: the code sent to the email opens the shell, its parts arriving, the name in My account",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "AC-01.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 21-11-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

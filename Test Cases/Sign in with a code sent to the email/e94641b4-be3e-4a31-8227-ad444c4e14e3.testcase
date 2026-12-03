@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "The fifth wrong code ends the code",
+  "expectedResult" : "redix-api #190 B6: after five wrong tries the right code opens nothing; another code has to be asked for",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#190 B6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 21-11-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

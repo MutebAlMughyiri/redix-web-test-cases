@@ -1,0 +1,17 @@
+{
+  "order" : "ynnnnnnn",
+  "description" : "The sign-in email is required and holds the APIs longest email",
+  "expectedResult" : "redix-api #107 D8, #190 R16: the email's field is required and holds at most the API's longest email",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 R16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

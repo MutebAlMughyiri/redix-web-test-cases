@@ -1,0 +1,17 @@
+{
+  "order" : "rnnnnn",
+  "description" : "An item points at another set of the project's",
+  "expectedResult" : "redix-api #193 R9: an item's Column sets offers the project's sets alone, and the one chosen is its tables' at once",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#193 R9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

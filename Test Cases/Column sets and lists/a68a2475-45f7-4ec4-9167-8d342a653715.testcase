@@ -1,0 +1,17 @@
+{
+  "order" : "annnnnnnnnnnnn",
+  "description" : "Whoever may not shape the structure does not see it",
+  "expectedResult" : "redix-api #193 R15: Column sets and Lists are not in the side menu of someone without the permission",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#193 R15",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,7 +1,7 @@
 {
   "order" : "s",
   "description" : "New user adds the person with the permissions ticked, and the details panel shows them",
-  "expectedResult" : "The panel shows the new person with two permissions; Users lists them",
+  "expectedResult" : "UC-007: New user adds the person with the permissions ticked, no username and no password asked, and the details panel shows them",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 23-11-2026 At 08:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 23-11-2026 At 08:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-008",
   "testData" : "",
   "preConditions" : ""

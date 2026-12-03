@@ -1,0 +1,17 @@
+{
+  "order" : "an",
+  "description" : "Every column but the entry's date and amount may be deleted",
+  "expectedResult" : "redix-api #193 R7: the date and the amount are fixed, with no Delete; every other column has one, the account's saying what removing it changes",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#193 R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

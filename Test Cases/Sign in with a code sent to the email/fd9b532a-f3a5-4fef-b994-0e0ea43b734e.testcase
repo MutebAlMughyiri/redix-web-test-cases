@@ -1,0 +1,17 @@
+{
+  "order" : "ynnn",
+  "description" : "What is neither an email nor a mobile is refused with the apps words",
+  "expectedResult" : "redix-api #190 R16: only an email or a mobile asks for a code; anything else is refused and the form keeps what was typed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 R16",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "onn",
+  "description" : "My name holds the API's longest name and my mobile takes digits alone",
+  "expectedResult" : "redix-api #107 D8, #190 R2: the name holds at most the API's longest name; the mobile takes digits after one plus at most",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 R2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "Settings",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "annnnnn",
+  "description" : "A set is added, renamed, opened and deleted while no item uses it",
+  "expectedResult" : "redix-api #193 R9: a set is added with its date and amount, renamed, and deleted, asked first; one items use is refused with the app's words",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#193 R9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

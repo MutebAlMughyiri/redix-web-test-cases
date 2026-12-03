@@ -1,0 +1,17 @@
+{
+  "order" : "ynnnn",
+  "description" : "Back from the code keeps the email typed",
+  "expectedResult" : "redix-api #190 R14: Back on the code's form goes back to the email's, the email as it was typed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 R14",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

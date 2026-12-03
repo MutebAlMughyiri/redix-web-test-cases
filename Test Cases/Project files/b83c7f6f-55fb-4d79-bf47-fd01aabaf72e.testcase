@@ -1,0 +1,17 @@
+{
+  "order" : "pnn",
+  "description" : "Export tables hands over a file another project imports",
+  "expectedResult" : "redix-api #193 R13: Export tables hands over the project's sets, lists, categories, items and tables; imported into another project it makes them there",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#193 R13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
