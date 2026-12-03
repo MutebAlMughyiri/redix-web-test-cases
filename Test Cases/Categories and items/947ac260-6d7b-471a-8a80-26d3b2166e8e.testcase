@@ -1,0 +1,17 @@
+{
+  "order" : "rnnnnnnnnnn",
+  "description" : "A table is refused while the project has no column set",
+  "expectedResult" : "The message says to add a column set first, and no item is kept",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R44",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 01:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 01:45:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
