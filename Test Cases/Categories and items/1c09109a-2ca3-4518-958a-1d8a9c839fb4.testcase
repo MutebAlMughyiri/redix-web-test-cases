@@ -1,0 +1,17 @@
+{
+  "order" : "zzzt",
+  "description" : "A new set made from Add table is offered the name of the table, else of its item",
+  "expectedResult" : "The name typed for the table, or the name of the item when none is typed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R58",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

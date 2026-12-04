@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "A table without a name shows the name of its item, whatever the item is called",
+  "expectedResult" : "A blank name is the name of the item, and follows it when it is renamed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R30",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

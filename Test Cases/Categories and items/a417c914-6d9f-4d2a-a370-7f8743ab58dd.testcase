@@ -1,0 +1,17 @@
+{
+  "order" : "zs",
+  "description" : "A table whose entry was removed after its approval is not deleted, and the message says why",
+  "expectedResult" : "The table looks empty, and the message speaks of entries removed after their approval",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #76 row 453",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

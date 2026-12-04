@@ -1,0 +1,17 @@
+{
+  "order" : "zzzx",
+  "description" : "An item is added with no table, and one is added to it after",
+  "expectedResult" : "The item is kept with none, and takes its first table from Tables",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R22, G13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "The longest column name is kept whole, one letter more is not typed, and the page stays as wide",
+  "expectedResult" : "A hundred letters are kept, and the page does not scroll sideways",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R45",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "A fixed column is renamed and moved, and stays fixed",
+  "expectedResult" : "The date and the amount take a new name and a new place, and neither can be deleted or switched off",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R47, R60",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

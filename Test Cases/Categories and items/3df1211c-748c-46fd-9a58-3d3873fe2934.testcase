@@ -1,0 +1,17 @@
+{
+  "order" : "zzzv",
+  "description" : "The columns of a new set are added beside the form, which stays as typed",
+  "expectedResult" : "Columns added beside Add item are kept, and the item saved after has them",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R45, R57",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzu",
+  "description" : "A new set needs a name, and Enter keeps it",
+  "expectedResult" : "An empty name is refused with its words; Enter adds the set, and the form is not sent",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R46",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
