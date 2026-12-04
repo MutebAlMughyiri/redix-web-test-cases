@@ -1,0 +1,17 @@
+{
+  "order" : "annnnnnnnnnnnnnn",
+  "description" : "A new column goes before the amount",
+  "expectedResult" : "A column added while the amount is last stands before it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R54",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

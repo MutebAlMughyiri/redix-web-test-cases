@@ -1,0 +1,17 @@
+{
+  "order" : "annnnnnnnnnnnnn",
+  "description" : "Required and In reports change with one tap, and the printed table follows",
+  "expectedResult" : "Each is kept as it is ticked; a column out of the reports leaves the printed table, whose rows show an amount added and one taken out",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R55, R56",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

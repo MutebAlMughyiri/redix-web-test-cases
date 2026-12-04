@@ -1,7 +1,7 @@
 {
   "order" : "a",
-  "description" : "A column is added to a set, edited, and deleted, asked first",
-  "expectedResult" : "AC-41.1, redix-api #193 R7: a column is added, renamed and deleted; Delete asks first, saying how many items and entries it goes from",
+  "description" : "A column is added to a set, renamed, and deleted, asked first",
+  "expectedResult" : "AC-41.1, redix-api #193 R50, R52, R56: a column is added by its name, renamed and deleted; Delete asks first, saying how many items and entries it goes from; the page says how many tables use the set",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
   "module" : "UC-041",
   "testData" : "",
   "preConditions" : ""

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznm",
+  "description" : "An entry says whether its amount is added or taken out, and none is chosen to begin with",
+  "expectedResult" : "Neither choice is taken on a new entry, and sending it says to choose one, keeping what was typed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R47",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

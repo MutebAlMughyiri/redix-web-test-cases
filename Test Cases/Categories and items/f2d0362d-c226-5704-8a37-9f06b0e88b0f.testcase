@@ -1,0 +1,17 @@
+{
+  "order" : "rnnnnnnnnnnn",
+  "description" : "A tables columns are added where they are asked, and what was typed stays",
+  "expectedResult" : "With no set the button says to add the columns here; the new set's name starts as the item's; its Columns open beside the form, which keeps the item's name and has the set chosen",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R46, R57, R58",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "rnnnnnnnnnnnn",
+  "description" : "A new sets name is taken once where a tables columns are asked",
+  "expectedResult" : "Refused with its words beside the name, and the choice stays as it was",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R46",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
