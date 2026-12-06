@@ -1,0 +1,17 @@
+{
+  "order" : "tn",
+  "description" : "A new list column opens with one empty choice, and a text column with none",
+  "expectedResult" : "The list column's popup shows one empty choice field, the text column's none; the choice typed in it is the column's",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 D4, findings row 464",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 07:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 07:10:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}
