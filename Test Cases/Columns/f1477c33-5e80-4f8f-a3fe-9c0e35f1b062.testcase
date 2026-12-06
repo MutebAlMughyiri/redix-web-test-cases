@@ -1,0 +1,17 @@
+{
+  "order" : "i",
+  "description" : "A column dragged keeps its new place",
+  "expectedResult" : "The column stands where it was dropped, and keeps it when the page opens again",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

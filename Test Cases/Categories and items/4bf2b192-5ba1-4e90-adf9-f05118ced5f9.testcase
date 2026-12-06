@@ -1,7 +1,7 @@
 {
   "order" : "u",
   "description" : "A second table without a name, or named as the item, is refused",
-  "expectedResult" : "Both are refused with the words of a taken name",
+  "expectedResult" : "Each is refused in the popup with the words of a taken name, and the item keeps one table",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

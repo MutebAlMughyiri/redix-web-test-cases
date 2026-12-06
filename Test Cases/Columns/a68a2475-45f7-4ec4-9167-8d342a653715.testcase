@@ -1,0 +1,17 @@
+{
+  "order" : "annnnnnnnnnnnn",
+  "description" : "Whoever may not shape the structure sees neither Main categories, nor Items, nor Columns",
+  "expectedResult" : "None of the three is in the side menu",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R15, #196 R1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzz",
+  "description" : "A table holds the five fixed columns, locked, the four besides the description required and locked",
+  "expectedResult" : "The date, the description, the movement type, the account and the amount are ticked and gray; all but the description are required and gray; the description's Required is kept",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R7, R8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

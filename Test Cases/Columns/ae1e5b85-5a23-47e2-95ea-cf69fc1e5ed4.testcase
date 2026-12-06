@@ -1,0 +1,17 @@
+{
+  "order" : "annn",
+  "description" : "A column no table ticks is not on Add entry, and is once its table ticks it",
+  "expectedResult" : "Its row counts no table and Add entry does not ask it; ticked in Excavation, it counts one and is asked",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

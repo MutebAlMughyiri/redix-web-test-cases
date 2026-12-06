@@ -1,7 +1,7 @@
 {
   "order" : "s",
   "description" : "A table without a name shows the name of its item, whatever the item is called",
-  "expectedResult" : "A blank name is the name of the item, and follows it when it is renamed",
+  "expectedResult" : "A blank name is the item's, on the panel and the row's chip, and follows it when it is renamed",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

@@ -1,0 +1,17 @@
+{
+  "order" : "annnn",
+  "description" : "The columns move with Alt and the arrows and keep their places",
+  "expectedResult" : "The column moved up keeps its place when the page opens again",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-41.2, redix-api #196 D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

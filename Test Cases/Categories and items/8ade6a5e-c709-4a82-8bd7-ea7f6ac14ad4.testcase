@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzr",
+  "description" : "Escape closes the popup and leaves the details panel, then closes the panel",
+  "expectedResult" : "The first Escape closes the popup alone, the second the panel",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R12",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

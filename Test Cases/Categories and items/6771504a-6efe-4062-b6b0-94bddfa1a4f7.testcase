@@ -1,7 +1,7 @@
 {
   "order" : "zw",
-  "description" : "Add table makes a contract, which says what remains of it",
-  "expectedResult" : "The table takes the name of the contractor, and says it is a contract and what remains",
+  "description" : "New table makes a contract, which says what remains of it",
+  "expectedResult" : "The table takes the contractor's name, its line says it is a contract and what remains, and its chip is marked a contract",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

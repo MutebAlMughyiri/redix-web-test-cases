@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzp",
+  "description" : "Unticking a column whose values entries hold asks first, then takes the values from that table alone",
+  "expectedResult" : "The first Save says how many entries lose the column's value and keeps nothing; a fact unticked warns of nothing; the second Save unticks it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G1, D2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,7 +1,7 @@
 {
   "order" : "zzt",
   "description" : "An empty table becomes a contract, and a table again",
-  "expectedResult" : "The contract takes the name of its contractor and is in Contracts, and the table takes the name typed and is not",
+  "expectedResult" : "The contract takes the name of its contractor and is in Contracts; a table again, it takes its name back and Contracts is empty",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

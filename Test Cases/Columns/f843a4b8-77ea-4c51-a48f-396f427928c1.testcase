@@ -1,0 +1,17 @@
+{
+  "order" : "l",
+  "description" : "Removing a value column says how many tables and entries lose it, and removing a fact says the entries keep it",
+  "expectedResult" : "The question counts one table and one entry for a text column, and says one entry keeps its payment method",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G3, D2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

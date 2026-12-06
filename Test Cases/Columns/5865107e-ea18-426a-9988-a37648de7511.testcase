@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "A column says which tables tick it, and its rename says so first and reaches each of them",
+  "expectedResult" : "The panel names Excavation, the Edit says the change reaches it, and its table's popup shows the new name",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 G2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

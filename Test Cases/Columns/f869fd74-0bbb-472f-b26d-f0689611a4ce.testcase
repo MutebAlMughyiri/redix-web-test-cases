@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "A fixed column is renamed and moved, and stays fixed and in the reports",
+  "expectedResult" : "The description takes a new name and a new place, stays Fixed, and its In reports tick is gray and ticked",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #196 R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}
