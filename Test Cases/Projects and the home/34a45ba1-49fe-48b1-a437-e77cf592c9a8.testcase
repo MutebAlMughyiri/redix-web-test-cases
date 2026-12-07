@@ -1,7 +1,7 @@
 {
   "order" : "o",
-  "description" : "Revenue and Expenses show their categories side by side, and nothing folds",
-  "expectedResult" : "Both sides show their categories at once, a click folds neither, and the home stands in the middle of the page",
+  "description" : "Revenue and Expenses show their categories side by side, and neither side folds",
+  "expectedResult" : "Both sides show their categories at once, a click on a side folds neither, and the home stands in the middle of the page",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Saturday 21-11-2026 At 18:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 23-11-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
   "module" : "UC-049",
   "testData" : "",
   "preConditions" : ""

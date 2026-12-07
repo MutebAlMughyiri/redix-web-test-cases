@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "A category of the summary unfolds on its items, with no arrow, and an item opens its report",
+  "expectedResult" : "Clicking Works unfolds Excavation with its total of 100 under it, with no arrow anywhere in the summary; a second click folds it again; Excavation opens its report",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-049, redix-api #201",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "The manager of a project holding one approved expense of 100 in Excavation, under Works"
+}

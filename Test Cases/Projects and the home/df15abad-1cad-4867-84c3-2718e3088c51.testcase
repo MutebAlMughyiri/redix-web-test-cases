@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "A line of the summary opens nothing for whoever may not see reports",
+  "expectedResult" : "For a person without See reports the summary holds no fold and no link, and clicking Works leaves the home as it was",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-049, redix-api #201",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "A person in a project holding one approved expense in Excavation, under Works, without See reports"
+}

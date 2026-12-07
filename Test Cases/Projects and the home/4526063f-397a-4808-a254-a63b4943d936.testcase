@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "An item standing alone in the summary opens its report",
+  "expectedResult" : "Clicking رأس المال, a revenue item standing alone, opens its report",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-049, redix-api #201",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "The manager of a project holding رأس المال"
+}
