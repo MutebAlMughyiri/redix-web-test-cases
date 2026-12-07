@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "A link that is not https is refused by the field before it is sent",
+  "expectedResult" : "An address and an http link each leave the field invalid and the form open; nothing is sent and More info still says No location yet",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-006, redix-api #194",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

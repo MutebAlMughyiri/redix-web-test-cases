@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A manager keeps a location and it opens in a new tab",
+  "expectedResult" : "More info first says No location yet; the location form asks for the map link; once saved the row offers Open in maps, a link to the map opening in a new tab",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-006, redix-api #194",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}
