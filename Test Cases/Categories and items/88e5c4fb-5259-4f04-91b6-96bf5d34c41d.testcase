@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzv",
+  "description" : "A table's Edit moves it with its entries to the item chosen in «البند», which offers the enabled items of its side alone",
+  "expectedResult" : "«البند» shows Excavation chosen and no revenue item; Plumbing chosen and saved, the chip leaves Excavation for Plumbing, and its popup there still counts its one entry",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200 R4, D1, D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

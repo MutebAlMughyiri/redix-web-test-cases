@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzt",
+  "description" : "A main category, or an item standing alone, moved with Alt+Down or dragged keeps its new place among its side's lines, the order of the periodic report",
+  "expectedResult" : "Works moved below Safety with Alt+Down is still there once Items is opened again; dragged back onto Safety it is first again, and stays",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #174 D1, AC-39.1; the owner, 7 Dec 2026",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

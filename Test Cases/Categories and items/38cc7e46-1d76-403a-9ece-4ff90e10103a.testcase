@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzw",
+  "description" : "A table's chip dropped on another item's tables moves the table there",
+  "expectedResult" : "Excavation's chip dropped on Plumbing's tables shows under Plumbing alone, and still does after a reload",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200 R5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

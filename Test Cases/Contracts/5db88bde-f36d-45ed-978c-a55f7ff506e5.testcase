@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "A contract with a payment still offers its item, and moves to another with it",
+  "expectedResult" : "Earthworks, holding a draft payment, offers its item in Edit; Plumbing chosen and saved, its panel and its row say Plumbing, and it still holds its payment",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200 D1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

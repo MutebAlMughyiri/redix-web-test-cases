@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzu",
+  "description" : "A main category and an item are disabled and enabled again from their ⋮",
+  "expectedResult" : "Works disabled from its ⋮ is marked disabled and enabled loses the mark; Excavation disabled says so under its name, and enabled says its count of tables again",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-05.3; the owner, 7 Dec 2026",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,7 +1,7 @@
 {
   "order" : "q",
-  "description" : "New table, a table's Edit, a table moved with Alt+Up, and Delete asked first, from an item's popup",
-  "expectedResult" : "The table is added, renamed, moved first in the item's popup and the row's chips, and deleted once asked, the popup showing the item again after each",
+  "description" : "New table from an item's ⋮, and from a table's chip its Edit, a move with Alt+Up and Delete asked first",
+  "expectedResult" : "New table from the item's ⋮ adds a chip; the chip's popup renames the table, Alt+Up moves it first among the chips, and Delete asked first removes it, Items drawn again after each",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 23-11-2026 At 13:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 07-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

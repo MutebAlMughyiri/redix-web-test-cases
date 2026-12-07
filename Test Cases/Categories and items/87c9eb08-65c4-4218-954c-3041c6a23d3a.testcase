@@ -1,7 +1,7 @@
 {
   "order" : "rn",
-  "description" : "An item stands alone under its side, a line of its own on Main categories, until it is moved to a main category, and out again",
-  "expectedResult" : "Items lists it under no main category and Main categories as a line of its own; moved in, the category counts it; moved out, it stands alone again",
+  "description" : "An item stands alone under its side, a line of its own on Items, until it is moved to a main category, and out again",
+  "expectedResult" : "Items lists it under no main category, a line of its own; moved in, it shows under the category; moved out, it stands alone again",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""

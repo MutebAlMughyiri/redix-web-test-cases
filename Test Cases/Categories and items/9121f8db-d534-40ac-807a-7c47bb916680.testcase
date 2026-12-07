@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzx",
+  "description" : "A refused drop opens the table's popup saying why, and the chip stays with its item",
+  "expectedResult" : "Dropped on an item holding a table of the same name, the table's popup says «يوجد جدول بهذا الاسم.» with that item chosen, and the chip is back with its own item; Cancel leaves both items as they were",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #200 R5, R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

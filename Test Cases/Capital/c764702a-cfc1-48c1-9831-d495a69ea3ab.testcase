@@ -1,7 +1,7 @@
 {
   "order" : "n",
-  "description" : "Add table adds a partner, and one with no money in it is deleted, asked first",
-  "expectedResult" : "The table stands last in Tables, then is gone",
+  "description" : "New table adds a partner, and one with no money in it is deleted, asked first",
+  "expectedResult" : "New table from «رأس المال»'s ⋮ adds the partner's table last in its row; one with no money in it is deleted once asked, then is gone",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 22-11-2026 At 23:20:00 [Asia/Riyadh]",
-  "updatedAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
   "module" : "UC-016",
   "testData" : "",
   "preConditions" : ""
