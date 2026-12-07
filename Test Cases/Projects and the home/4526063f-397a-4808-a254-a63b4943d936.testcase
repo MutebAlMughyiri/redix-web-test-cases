@@ -1,7 +1,7 @@
 {
   "order" : "t",
   "description" : "An item standing alone in the summary opens its report",
-  "expectedResult" : "Clicking رأس المال, a revenue item standing alone, opens its report",
+  "expectedResult" : "Clicking رأس المال, a revenue item standing alone with one table, opens its report on that table at once, the way back naming رأس المال",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 12:30:00 [Asia/Riyadh]",
   "module" : "UC-049",
   "testData" : "",
   "preConditions" : "The manager of a project holding رأس المال"
