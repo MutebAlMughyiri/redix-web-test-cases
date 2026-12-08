@@ -1,0 +1,17 @@
+{
+  "order" : "z",
+  "description" : "A transfer saved after the project was finished says the project is finished",
+  "expectedResult" : "The transfer form stays open and says transfers.projectFinished; no money moves (AC-04.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-04.1, redix-api #76 row 490",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 14:43:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 14:43:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
