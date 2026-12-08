@@ -1,0 +1,17 @@
+{
+  "order" : "zy",
+  "description" : "My permissions keeps the tables' heading over their ticks",
+  "expectedResult" : "On My permissions «الجداول التي تراها» and its ticks are one block: the ticks start right under the heading, in its column, rather than on the page grid's next row (the tables' heading, its hint and its ticks are one block, tableTicks)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #173",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "module" : "UC-007",
+  "testData" : "",
+  "preConditions" : ""
+}
