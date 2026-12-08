@@ -1,0 +1,17 @@
+{
+  "order" : "f",
+  "description" : "Copy UUID puts the project's UUID on the clipboard and says so, for a member holding nothing else",
+  "expectedResult" : "redix-api #202 R4, R9, D5, G8: More info shows the project's UUID to someone holding only «يرى المشروع»; «نسخ رقم المشروع» puts it on the clipboard and says «نُسخ رقم المشروع.» beside it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

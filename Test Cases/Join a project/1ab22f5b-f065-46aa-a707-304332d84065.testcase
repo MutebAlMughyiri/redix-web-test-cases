@@ -1,0 +1,17 @@
+{
+  "order" : "d",
+  "description" : "A rejection's reason shows on the person's row until dismissed",
+  "expectedResult" : "redix-api #202 D4: Reject asks the reason in the details panel and Join requests says the request was rejected; the person's project menu then shows the reason on the request's row, and Dismiss removes it for good",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

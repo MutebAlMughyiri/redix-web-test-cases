@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "Approving with ticks lets the person in holding what was ticked",
+  "expectedResult" : "redix-api #202 R6, D2, G2: Approve opens the request with the person's name, New user's role name and ticks, «يرى المشروع» always ticked; a permission ticked and a role name typed, Approve brings Join requests back saying the person joined, the list empty; the person then holds the project and that permission",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

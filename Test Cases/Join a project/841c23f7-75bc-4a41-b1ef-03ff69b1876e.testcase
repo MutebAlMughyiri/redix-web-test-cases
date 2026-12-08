@@ -1,0 +1,17 @@
+{
+  "order" : "e",
+  "description" : "Withdraw takes a waiting request back",
+  "expectedResult" : "redix-api #202 D4: «سحب الطلب» on a waiting request's row in the project menu removes it, in the menu and for the manager",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

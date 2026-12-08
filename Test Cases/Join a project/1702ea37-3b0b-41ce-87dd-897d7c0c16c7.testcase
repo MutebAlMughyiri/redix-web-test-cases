@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "Access existing project sends a UUID, a malformed one refused before sending, and the menu shows it waiting with no name",
+  "expectedResult" : "redix-api #202 R1, R3, R8, R16: someone with no project opens «الوصول لمشروع قائم» from the project menu, under Register new project, and sees where to find the UUID; a malformed UUID is refused by the browser and nothing is sent; a project's UUID is sent and the form says the request waits; the project menu shows «طلب انضمام بانتظار الموافقة» with the UUID typed and no project to open",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

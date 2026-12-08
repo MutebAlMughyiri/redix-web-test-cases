@@ -1,0 +1,17 @@
+{
+  "order" : "b",
+  "description" : "The user manager finds the request in Join requests, and someone without Manage users has no such item",
+  "expectedResult" : "redix-api #202 R7, D3: the project's user manager opens «طلبات الانضمام» from the side menu's More and sees the request with the person's name and email; someone in the project without «إدارة المستخدمين» has no such item",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 08-12-2026 At 04:25:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}
