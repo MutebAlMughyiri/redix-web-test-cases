@@ -1,7 +1,7 @@
 {
   "order" : "annnnnnnnnnnnn",
-  "description" : "Whoever may not shape the structure sees neither Items nor Columns",
-  "expectedResult" : "Neither is in the side menu, and Main categories is in it for no one",
+  "description" : "Whoever does not see the structure finds Items and Columns gray",
+  "expectedResult" : "Items and Columns stand gray in the side menu, saying they need «يرى الهيكل» (redix-api #208 R1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 07-12-2026 At 03:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-013",
   "testData" : "",
   "preConditions" : ""

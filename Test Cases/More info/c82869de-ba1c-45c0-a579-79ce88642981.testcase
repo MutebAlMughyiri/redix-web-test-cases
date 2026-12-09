@@ -1,7 +1,7 @@
 {
   "order" : "r",
-  "description" : "A member reads the location with no button to change it",
-  "expectedResult" : "A person in the project without ManageProject sees Open in maps linking to the map, and no Location button",
+  "description" : "A member reads the location with its change button gray",
+  "expectedResult" : "A person in the project without EditProject sees Open in maps linking to the map, and the Location button gray (redix-api #208 R1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 08-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-006",
   "testData" : "",
   "preConditions" : ""

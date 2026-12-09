@@ -1,7 +1,7 @@
 {
   "order" : "zzy",
-  "description" : "Whoever may not keep the settings adds no contract and changes none",
-  "expectedResult" : "New table asks no contract, and a contract's popup has Save and Delete gray",
+  "description" : "Whoever holds no contract permission adds no contract and changes none",
+  "expectedResult" : "New table shows the contract tick gray, and a contract's popup has Save and Delete gray (redix-api #208 R1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 09-12-2026 At 05:30:00 [Asia/Riyadh]",
   "module" : "UC-012",
   "testData" : "",
   "preConditions" : ""
