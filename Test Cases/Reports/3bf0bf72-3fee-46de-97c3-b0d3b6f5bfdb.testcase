@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "Reports, Issue and a report's files each ask their own permission, gray with its reason without it",
+  "expectedResult" : "With See reports alone, Issue is gray saying it needs Issue reports; with Issue reports, report 1 is issued and its PDF is gray saying it needs Download reports; with Download reports, its PDF downloads; without See reports, Reports is gray in the side menu saying it needs See reports",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-053, redix-api #131, #208 R1, R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 10-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 10-12-2026 At 22:00:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
