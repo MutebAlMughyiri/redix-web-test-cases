@@ -1,0 +1,17 @@
+{
+  "order" : "nn",
+  "description" : "My email's code counts its 2 minutes down, then says the code has expired and grays Save",
+  "expectedResult" : "The code form says how long the code sent to the new email may still be typed, counting down from 2:00, as sign-in's does; once it is out the line says the code has expired and Save is gray. A wrong code is refused in its own line while the count runs on (redix-api findings row 508)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 508",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 01:24:02 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 01:24:02 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}
