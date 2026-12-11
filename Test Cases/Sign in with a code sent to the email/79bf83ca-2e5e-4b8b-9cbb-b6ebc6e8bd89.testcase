@@ -1,0 +1,17 @@
+{
+  "order" : "ynnnnnnnnn",
+  "description" : "A mails Copy code button copies its code and says so",
+  "expectedResult" : "redix-api #191 D5: the page a mail's Copy code opens shows the code, puts it on the clipboard as it opens and again on a tap, and says it was copied",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#191 D5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
