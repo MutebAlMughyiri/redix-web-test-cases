@@ -1,7 +1,7 @@
 {
   "order" : "zzzr",
-  "description" : "A deduction with no description is refused with its words",
-  "expectedResult" : "An expense of a negative amount sent with no description is refused with the words of expenses.deductionNeedsDescription, and what was typed stays (deductionNeedsDescription, redix-api #107 D8)",
+  "description" : "A deduction is typed above zero and sent with no description",
+  "expectedResult" : "An amount below zero is refused as typed; 100 at «سحب مبلغ» with no description is sent and shows (100.00) (redix-api #211 R14, D5)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
   "module" : "UC-022",
   "testData" : "",
   "preConditions" : ""

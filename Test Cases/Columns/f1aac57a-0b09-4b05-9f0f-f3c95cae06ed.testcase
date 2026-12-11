@@ -1,0 +1,17 @@
+{
+  "order" : "zk",
+  "description" : "Removing a column whose action entries count says how many and keeps it",
+  "expectedResult" : "Removing «مرتجع» while one draft has it on says the entries counting its action, 1, and the column stays with its action (redix-api #211 R13, D4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

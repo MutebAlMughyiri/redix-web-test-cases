@@ -1,7 +1,7 @@
 {
   "order" : "an",
-  "description" : "The five fixed columns are marked fixed, and none of them is removed",
-  "expectedResult" : "Each of the five says Fixed and offers Edit alone; another column offers Remove",
+  "description" : "The four fixed columns are marked fixed, and none of them is removed",
+  "expectedResult" : "Each of the four says Fixed and offers Edit alone; another column, the movement type among them, offers Remove (redix-api #211 D7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Thursday 03-12-2026 At 05:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Sunday 06-12-2026 At 05:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
   "module" : "UC-013",
   "testData" : "",
   "preConditions" : ""

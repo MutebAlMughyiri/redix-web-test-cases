@@ -1,0 +1,17 @@
+{
+  "order" : "zi",
+  "description" : "A new column is its name its kind and its action",
+  "expectedResult" : "New column of the kind «نعم أو لا» asks its action; «المبلغ × −1» chosen, «مرتجع» is kept with the action negate; a text column asks no action (redix-api #211 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zj",
+  "description" : "A toggle column is ticked on Add entry",
+  "expectedResult" : "«مرتجع» × −1, ticked required in Excavation, shows unticked and not required on Add entry; ticked, 100 is sent and kept as (100.00) (redix-api #211 R1, R4, R16)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}
