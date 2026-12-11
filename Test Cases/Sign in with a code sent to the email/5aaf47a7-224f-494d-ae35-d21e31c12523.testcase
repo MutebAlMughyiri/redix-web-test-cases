@@ -1,0 +1,17 @@
+{
+  "order" : "ynnnnn",
+  "description" : "The code form counts its 2 minutes down, then says the code has expired and grays Sign in",
+  "expectedResult" : "The code form says how long its code may still be typed, counting down from 2:00; once it is out the line says the code has expired and Sign in is gray, until Send another code draws a new form at 2:00 (the owner, 11 Dec 2026)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-02.8",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 03:55:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 03:55:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
