@@ -1,7 +1,7 @@
 {
   "order" : "zzz",
   "description" : "Show more adds the page after the last row under the rows, and goes once no older entry is left",
-  "expectedResult" : "Thirty rows, then the thirty-first under them, the newest still on top, and Show more gone; no row shown is read again (redix-api findings row 383)",
+  "expectedResult" : "pageSize rows, then the one more under them, the newest still on top, and Show more gone; no row shown is read again (redix-api findings row 383, #212 R4)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 27-11-2026 At 20:25:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 27-11-2026 At 20:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 04:00:00 [Asia/Riyadh]",
   "module" : "UC-028",
   "testData" : "",
   "preConditions" : ""
