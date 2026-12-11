@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzno",
+  "description" : "Change keeps the entry's supplier, though it is not among the twenty suppliers Add entry offers",
+  "expectedResult" : "Change shows the entry's supplier picked although twenty suppliers used as often come before it by name; after sending, the panel shows the new amount and the same supplier",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-033, redix-api #166",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

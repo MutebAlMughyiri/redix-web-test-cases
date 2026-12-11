@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznp",
+  "description" : "Quick add reads a VAT number typed in Arabic digits",
+  "expectedResult" : "The supplier is added and picked, its VAT number kept in Western digits, as the suppliers page keeps one",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-019",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 11-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 11-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "module" : "UC-019",
+  "testData" : "",
+  "preConditions" : ""
+}
