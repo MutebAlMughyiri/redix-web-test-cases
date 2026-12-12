@@ -1,0 +1,17 @@
+{
+  "order" : "zm",
+  "description" : "The account alone of the fixed columns leaves the reports",
+  "expectedResult" : "In reports is locked on the date, the description and the amount; on «الحساب» it is open, and unticked the column's panel says — (findings row 519)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 06:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:40:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

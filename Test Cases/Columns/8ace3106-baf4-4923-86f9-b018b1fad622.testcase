@@ -1,0 +1,17 @@
+{
+  "order" : "zl",
+  "description" : "Add entry is one column of fields of one width each name above its field and the file where its column stands",
+  "expectedResult" : "Every field of Add entry on Excavation is the form's one width and the amount's name stands above it; with «المرفق» moved first in Columns, the file is the first field after the table (findings row 518)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 06:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:40:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

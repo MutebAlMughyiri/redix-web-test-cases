@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzy",
+  "description" : "Swapping a toggle for the movement type says what moves first and Save again hands its entries over",
+  "expectedResult" : "Excavation unticking «مرتجع» for «نوع الحركة» while a draft has it ticked says «مرتجع» moves from 1 entry to «نوع الحركة» and keeps the popup; Save again closes it, and the draft is «سحب مبلغ» at −100 (findings row 517 R9, G1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 06:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 06:40:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
