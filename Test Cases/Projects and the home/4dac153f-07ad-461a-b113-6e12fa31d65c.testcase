@@ -1,0 +1,17 @@
+{
+  "order" : "y",
+  "description" : "A star makes a project the default saying so the next visit opens its home straight and a second star clears it",
+  "expectedResult" : "A new person stars their project in the project menu: the star is pressed and the menu says the project is the default; opening the web again lands straight on its home; a second star unpresses it (AC-37.1, UC-049)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "AC-37.1, UC-049",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "A person in a project holding one approved expense in Excavation, under Works, without See reports"
+}

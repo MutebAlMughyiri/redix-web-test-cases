@@ -1,0 +1,17 @@
+{
+  "order" : "zb",
+  "description" : "A project one may not open is neither chosen nor starred",
+  "expectedResult" : "A person in one project asks to choose, then to star, another project they are not in: both answer 404, and the list still asks them to choose (UC-049, redix-api #165)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-049",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "A person in a project holding one approved expense in Excavation, under Works, without See reports"
+}

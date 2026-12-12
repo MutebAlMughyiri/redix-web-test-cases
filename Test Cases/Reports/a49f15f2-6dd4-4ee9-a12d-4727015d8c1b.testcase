@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "An item reports row says its value in a money column the item prints written as money",
+  "expectedResult" : "A money column Unit cost, ticked in Excavation's table and shown in the reports, holding 1234.5 on an approved entry: the item's report has a Unit cost column and the entry's row says 1,234.50 in it (UC-049)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-049",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

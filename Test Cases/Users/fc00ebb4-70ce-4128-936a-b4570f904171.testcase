@@ -1,0 +1,17 @@
+{
+  "order" : "zza",
+  "description" : "New user holds the project's permissions under sixteen group headings",
+  "expectedResult" : "redix-api #208 R15: New user shows sixteen group headings, project to project files, each with its permissions under it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #208",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}

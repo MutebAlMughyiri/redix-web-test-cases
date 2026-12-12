@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzza",
+  "description" : "A column that turns entries below zero is not unticked in its popup while they count it",
+  "expectedResult" : "Excavation unticking «مرتجع» while a draft has it ticked, with no other column in its place, is refused with the words saying 1 entry counts it, and opened again it still ticks «مرتجع» (redix-api findings row 517 R10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 517 R10",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

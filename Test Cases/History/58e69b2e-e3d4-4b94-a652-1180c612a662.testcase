@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "My history narrows to signing in, the fingerprint and the details, and offers no password kind",
+  "expectedResult" : "«سجلي» opened from the top bar, its search open and its kind filter opened offers exactly three kinds, signing in, the fingerprint and the details, in that order: no password kind, since no password exists (redix-api #190 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #190 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

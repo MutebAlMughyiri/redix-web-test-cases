@@ -1,0 +1,17 @@
+{
+  "order" : "u",
+  "description" : "A person who no longer sees a table still reads the periodic report whole",
+  "expectedResult" : "The manager issues report 1 over an approved payment of 100 in Excavation; a person holding See reports, with Excavation's table unticked for them, still finds report 1 in Reports and opens it with its 100.00, as the manager reads it (redix-api findings row 498)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 498",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

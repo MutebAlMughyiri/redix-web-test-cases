@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzz",
+  "description" : "A table ticking a second column that turns the amount below zero is refused in its popup and keeps the one it had",
+  "expectedResult" : "Excavation ticking «مرتجع» and then «نوع الحركة» too is refused with «يأخذ الجدول عمودًا واحدًا يجعل المبلغ سالبًا…» in its popup; opened again it ticks «مرتجع» alone (findings row 517 R6, D3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 517 R6, D3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:00:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

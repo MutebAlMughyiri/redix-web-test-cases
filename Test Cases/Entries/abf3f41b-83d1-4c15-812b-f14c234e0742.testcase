@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznu",
+  "description" : "A rejected entry says why in its panel and its Change reads Fix and opens the form with its amount",
+  "expectedResult" : "A waiting entry of 250 rejected with Wrong amount shows the reason in its panel, its Change reads «تعديل وإعادة إرسال», and pressing it opens the form holding 250 (UC-028, UC-033)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-028, UC-033",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

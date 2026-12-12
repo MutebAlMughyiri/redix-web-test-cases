@@ -1,0 +1,17 @@
+{
+  "order" : "ynnnnnnno",
+  "description" : "One line under Send code says signing in agrees to the terms and the privacy policy each a link to its page in a tab of its own",
+  "expectedResult" : "The sign-in form shows one line under Send code; «شروط الاستخدام» links to /terms and «سياسة الخصوصية» to /privacy, each opening in a tab of its own, and both pages answer (UC-002)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-002",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

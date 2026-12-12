@@ -1,0 +1,17 @@
+{
+  "order" : "z",
+  "description" : "A contracts documents stand gray for whoever may not attach them saying so",
+  "expectedResult" : "A person holding «إضافة العقود» but not «إرفاق مستندات العقود» opens New contract: its documents field is disabled, titled with the permission it needs (UC-020, redix-api #208 R1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-020",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

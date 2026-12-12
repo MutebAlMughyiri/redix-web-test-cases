@@ -1,0 +1,17 @@
+{
+  "order" : "po",
+  "description" : "The home shows completion as the app does with a half rounded away from zero",
+  "expectedResult" : "Approved expenses of 1 and 800 put into رأس المال make 0.125%: the home's summary says its completion is 0.13%, as the app shows it (findings row 367)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 367",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

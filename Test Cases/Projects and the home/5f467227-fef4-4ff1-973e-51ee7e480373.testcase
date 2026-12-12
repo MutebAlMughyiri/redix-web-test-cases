@@ -1,0 +1,17 @@
+{
+  "order" : "zc",
+  "description" : "Without see expenses the homes category lines stay with their totals and open nothing",
+  "expectedResult" : "A person holding «يرى تقارير البنود» but not «يرى المصروفات» finds Works on the home with its total, 100.00, and nothing to open under it; once they also hold «يرى المصروفات», Works opens Excavation's report (UC-049, findings row 522, \"Home stays\")",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-049",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "A person in a project holding one approved expense in Excavation, under Works, without See reports"
+}

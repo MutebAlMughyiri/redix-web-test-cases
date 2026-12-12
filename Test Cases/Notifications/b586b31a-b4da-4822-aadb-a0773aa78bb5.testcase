@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "A notification about an entry opens Entries with the entry in the details panel",
+  "expectedResult" : "The manager's waiting entry is rejected with Wrong amount; its notification «رُفض قيدك» opened brings Entries in front with the entry's panel beside it, saying Wrong amount (UC-036)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-036",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

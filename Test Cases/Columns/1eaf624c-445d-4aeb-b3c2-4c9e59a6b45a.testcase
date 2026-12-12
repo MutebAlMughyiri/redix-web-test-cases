@@ -5,7 +5,7 @@
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "redix-api #193 R11",
+  "reference" : "redix-api #196 D5",
   "groups" : [],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",

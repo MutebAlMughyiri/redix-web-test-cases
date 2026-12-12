@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznv",
+  "description" : "An approved entrys Change stays gray saying the entry is approved",
+  "expectedResult" : "The manager opens an approved entry: its Change is disabled and its title gives the approved entry's refusal (BR-11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-033, BR-11",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

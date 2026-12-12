@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznx",
+  "description" : "Remove asks first and Cancel keeps the draft while Remove takes it out of the list",
+  "expectedResult" : "Remove on a draft asks «حذفه؟»; Cancel leaves the draft in the list; Remove asked again and confirmed says «حُذف.» and its row leaves the list (UC-028, UC-033)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-028, UC-033",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

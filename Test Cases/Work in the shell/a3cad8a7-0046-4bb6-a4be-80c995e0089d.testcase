@@ -1,0 +1,17 @@
+{
+  "order" : "z",
+  "description" : "Every control of a page a person may not use is gray with the permission it needs",
+  "expectedResult" : "A member who may open each page but holds nothing more finds, gray and titled «يحتاج صلاحية» and the permission it needs: Accounts' Add account and Transfer; Approvals' history and Approve selected; Suppliers', Contracts', Documents', Users' and Payment methods' add; Items' Add category and Add item; Columns' Add column; More info's Rename, description, Add unit, Close, Export tables, Import a file, Archive and Retrieve (redix-api #208 R1, R6, R7, D23)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #208 R1, R6, R7, D23",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

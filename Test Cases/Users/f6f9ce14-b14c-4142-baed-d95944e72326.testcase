@@ -1,0 +1,17 @@
+{
+  "order" : "zz",
+  "description" : "Whoever may add people but neither grant permissions, tick tables nor name roles finds the seven free and the rest gray, each saying what it needs",
+  "expectedResult" : "redix-api #208 D20, R5: on New user, the role name stands gray saying it needs «تسمية الأدوار»; «يرى الملخص», one of the seven every member holds, is ticked and free; «تسجيل القيود» stands gray saying it needs «منح الصلاحيات»; a table's tick stands gray saying it needs «اختيار الجداول»",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #208",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}

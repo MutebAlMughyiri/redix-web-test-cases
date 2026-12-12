@@ -1,7 +1,7 @@
 {
   "order" : "s",
   "description" : "A category of several sheets unfolds on them, with no arrow, and a sheet opens its report",
-  "expectedResult" : "Clicking Works unfolds Excavation with its total of 100 and Concrete under it, with no arrow anywhere in the summary; a second click folds it again; Excavation opens its report",
+  "expectedResult" : "Clicking Works unfolds Excavation with its total of 100 and Concrete under it, with no arrow anywhere in the summary; a second click folds it again, and Enter unfolds and folds it the same way (redix-api #201 R9); Excavation opens its report",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",

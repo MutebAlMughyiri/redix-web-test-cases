@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "A category showing no sheet opens nothing",
+  "expectedResult" : "An expenses main category Landscaping holding no sheet yet shows its line on the home's summary as text, which opens nothing when clicked: the home stays (redix-api #201 D2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #201 D2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "A person in a project holding one approved expense in Excavation, under Works, without See reports"
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznw",
+  "description" : "A draft is sent from its panel and then waits for approval",
+  "expectedResult" : "The manager opens a draft and presses Send: the panel says «أُرسل للاعتماد» and the entry stands «بانتظار الاعتماد» (UC-028)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-028",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

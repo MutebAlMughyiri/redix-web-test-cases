@@ -1,0 +1,17 @@
+{
+  "order" : "g",
+  "description" : "Approving keeps the role name typed and the table left unticked",
+  "expectedResult" : "redix-api #202 G2, R6: approving a request with a role name typed and one table unticked lets the person in under that role name, the table hidden from them",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #202",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

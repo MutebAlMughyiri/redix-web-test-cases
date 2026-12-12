@@ -1,0 +1,17 @@
+{
+  "order" : "z",
+  "description" : "What waits shows on the home to whoever sees approvals and to no one else",
+  "expectedResult" : "With an entry waiting, the manager's home says one waits and for how much; a person holding what every member holds but not «يرى الاعتمادات» sees no line of what waits (UC-049)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-049",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "A person in a project holding one approved expense in Excavation, under Works, without See reports"
+}

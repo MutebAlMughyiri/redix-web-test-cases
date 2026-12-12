@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "A revenue category of several sheets unfolds on them as an expenses one does",
+  "expectedResult" : "A revenue main category Sales holding the sheets Flats and Shops: its line on the home's summary unfolds on both, and Shops opens its report (redix-api #201 R6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #201 R6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "A person in a project holding one approved expense in Excavation, under Works, without See reports"
+}

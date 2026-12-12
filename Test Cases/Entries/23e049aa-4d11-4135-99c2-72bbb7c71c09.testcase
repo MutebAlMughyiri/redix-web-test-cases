@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznz",
+  "description" : "Quick add stands gray for whoever may not add suppliers saying so",
+  "expectedResult" : "A person holding «تسجيل المصروفات» but not «إضافة مورد» opens Add entry on Excavation: Quick add is disabled, titled «يحتاج صلاحية «إضافة مورد»» (UC-019, redix-api #208 R1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-019",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

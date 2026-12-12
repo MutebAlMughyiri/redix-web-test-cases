@@ -1,0 +1,17 @@
+{
+  "order" : "y",
+  "description" : "Every side menu item a person may not open is gray with the permission it needs",
+  "expectedResult" : "A member holding the seven every member holds sees Approvals, Reports, Expenses, Revenue, Project history, Users, Permission requests, Join requests, Items, Columns, Payment methods and VAT refund gray, each titled «يحتاج صلاحية» and the permission it needs; a person holding none of the seven sees Accounts, Suppliers, Contracts and Documents gray the same way, and the home says the summary needs «يرى الملخص» (redix-api #208 R1, R4, D13)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #208 R1, R4, D13",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

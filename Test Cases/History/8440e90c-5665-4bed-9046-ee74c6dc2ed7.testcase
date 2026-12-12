@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A choice added to a list column on its own is a line of its own",
+  "expectedResult" : "A list column Grade holding the choice A gains the choice B in a request of its own: «سجل المشروع» shows a line saying it created the column's choice B (findings row 465)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 465",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

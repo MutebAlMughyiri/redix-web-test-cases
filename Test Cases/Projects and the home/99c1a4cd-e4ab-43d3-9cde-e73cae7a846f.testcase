@@ -1,0 +1,17 @@
+{
+  "order" : "za",
+  "description" : "My custody shows on the home of whoever holds it while it is active",
+  "expectedResult" : "A cash custody Site cash held by the manager shows on their home as «عهدتي · Site cash» with its balance; once disabled it leaves the home (UC-049, UC-015)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-049, UC-015",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : "A person in a project holding one approved expense in Excavation, under Works, without See reports"
+}

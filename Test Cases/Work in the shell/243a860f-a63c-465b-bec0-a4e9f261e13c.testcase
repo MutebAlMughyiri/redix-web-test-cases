@@ -1,0 +1,17 @@
+{
+  "order" : "za",
+  "description" : "Every action of a records panel a person may not use is gray with the permission it needs",
+  "expectedResult" : "A member who may open each page but holds nothing more opens a record and finds, gray and titled «يحتاج صلاحية» and the permission it needs: an account's Edit, Disable and Delete; a contract's Edit and Disable; a payment method's Rename, Disable and Delete; the manager's Edit and Disable on Users; a supplier's Edit and Disable (redix-api #208 R1, R6, R12)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #208 R1, R6, R12",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

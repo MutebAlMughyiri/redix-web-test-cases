@@ -1,7 +1,7 @@
 {
   "order" : "q",
   "description" : "A link that is not https is refused by the field before it is sent",
-  "expectedResult" : "An address and an http link each leave the field invalid and the form open; nothing is sent and More info still says No location yet",
+  "expectedResult" : "The field holds at most 2,000 characters; an address, an http link and an https link holding a space each leave the field invalid and the form open; nothing is sent and More info still says No location yet (redix-api #194 R9)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",

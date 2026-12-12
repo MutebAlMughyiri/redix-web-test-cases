@@ -1,0 +1,17 @@
+{
+  "order" : "v",
+  "description" : "Add entry on a contract asks no supplier even when its table ticks the supplier",
+  "expectedResult" : "A contract Contractor Z on Excavation whose table ticks المورد: Add entry on Excavation asks the supplier, and on Contractor Z it asks none (redix-api #197 R3, D1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #197 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

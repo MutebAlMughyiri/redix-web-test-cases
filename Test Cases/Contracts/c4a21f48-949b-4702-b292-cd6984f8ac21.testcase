@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "A contract whose table is unticked for the person keeps its Report gray, saying the table is hidden from them",
+  "expectedResult" : "redix-api #208 D22, D6: someone holding «يرى تقارير العقود» opens a contract's report from its panel; once the contract's table is unticked for them, the same Report stands gray with «permissions.tableHidden»'s words as its reason",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #208",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

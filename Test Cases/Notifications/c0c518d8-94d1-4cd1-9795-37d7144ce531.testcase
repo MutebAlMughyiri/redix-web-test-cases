@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "The unread count keeps its name for a screen reader once a notification is opened",
+  "expectedResult" : "A manager told of their project's approval and of a join request sees 2 in the top bar, named «الإشعارات» for a screen reader; opening the approval leaves 1, still named «الإشعارات» (redix-api findings row 500)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 500",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

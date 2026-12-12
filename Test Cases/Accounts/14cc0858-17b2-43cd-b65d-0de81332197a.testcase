@@ -1,0 +1,17 @@
+{
+  "order" : "za",
+  "description" : "Update the actual balances is gray with its reason once a table is unticked for the person",
+  "expectedResult" : "A person holding Check the balances opens Accounts and Update is enabled; once a table is unticked for them, Accounts opened again shows Update gray, its title saying it needs every table (redix-api #193 R40, #208 R1, BR-26)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #193 R40",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

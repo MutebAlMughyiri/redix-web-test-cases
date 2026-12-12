@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznr",
+  "description" : "Edit description changes an approved entrys description alone and the entry stays approved",
+  "expectedResult" : "The manager opens an approved entry, presses «تعديل الوصف», types Second batch and saves: the panel's description reads Second batch, the entry stays «معتمد» and the form closes (AC-50.2, findings row 525)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 525, AC-50.2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

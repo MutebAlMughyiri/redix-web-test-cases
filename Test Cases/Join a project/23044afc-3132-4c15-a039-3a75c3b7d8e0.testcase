@@ -1,7 +1,7 @@
 {
   "order" : "b",
-  "description" : "The user manager finds the request in Join requests, and someone without Manage users has no such item",
-  "expectedResult" : "redix-api #202 R7, D3: the project's user manager opens «طلبات الانضمام» from the side menu's More and sees the request with the person's name and email; someone in the project without «إدارة المستخدمين» has no such item",
+  "description" : "The user manager finds the request in Join requests, and someone who may not see join requests finds the item gray",
+  "expectedResult" : "redix-api #202 R7, D3: the project's user manager opens «طلبات الانضمام» from the side menu's More and sees the request with the person's name and email; someone in the project without «يرى طلبات الانضمام» finds the item gray, saying it needs that permission (redix-api #208 R1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

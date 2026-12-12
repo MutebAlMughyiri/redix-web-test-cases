@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznq",
+  "description" : "An invoice of a table a person no longer sees is not found at its web address",
+  "expectedResult" : "A person signed in to the web reads an approved entry's invoice at /attachment/{id} while Excavation's table is ticked for them; once their manager unticks it, the same address answers 404, as the API's route does (redix-api findings row 496, BR-31)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 496",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

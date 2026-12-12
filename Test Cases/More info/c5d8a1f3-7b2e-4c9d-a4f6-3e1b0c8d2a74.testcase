@@ -1,7 +1,7 @@
 {
   "order" : "n",
   "description" : "Close the project, asked first, leaves it read only",
-  "expectedResult" : "More info says the project reads only, and offers no change",
+  "expectedResult" : "More info says the project reads only, and offers no change: Rename, Close and Change location are gray (redix-api #194 R6)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",

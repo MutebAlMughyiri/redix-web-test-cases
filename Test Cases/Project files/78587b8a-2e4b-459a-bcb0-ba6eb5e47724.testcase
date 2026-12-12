@@ -1,0 +1,17 @@
+{
+  "order" : "pnnno",
+  "description" : "Each of the project's files follows its own permission: export and import work for whoever holds them, archive and retrieve stay gray saying what they need",
+  "expectedResult" : "redix-api #208 R1, R3: someone holding «تصدير ملف المشروع» and «استيراد ملف المشروع» alone finds Export tables and Import working on More info, and Archive and Retrieve gray, each saying the permission it needs",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #208",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

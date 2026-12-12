@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznt",
+  "description" : "Another persons entry asks manage any entry beside describe entries before Edit description works",
+  "expectedResult" : "A person holding «وصف القيود» but not «إدارة أي قيد» opens the manager's approved entry: «تعديل الوصف» is disabled and its title says it needs «إدارة أي قيد», as the API decides (findings row 525)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 525, #208 R1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}
