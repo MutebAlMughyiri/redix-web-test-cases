@@ -1,7 +1,7 @@
 {
   "order" : "zzzzny",
   "description" : "In a finished project a drafts actions stay gray saying the project is finished",
-  "expectedResult" : "Once the project is finished (it can be finished only while no entry waits), a draft's Send, «تعديل الوصف» and Remove are disabled titled «هذا المشروع منتهٍ، فلا يمكن تغييره.», and Change «هذا المشروع منتهٍ، ولا يمكن تغيير شيء فيه.» (AC-04.1, UC-028)",
+  "expectedResult" : "Once the project is finished (it can be finished only while no entry waits), a draft's Send, «تعديل الوصف», Remove and Change are disabled, each titled «هذا المشروع منتهٍ، فلا يمكن تغييره.», the one sentence for a finished project (AC-04.1, UC-028, findings row 529)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",

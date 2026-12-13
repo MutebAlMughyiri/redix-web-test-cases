@@ -1,7 +1,7 @@
 {
   "order" : "z",
   "description" : "A transfer saved after the project was finished says the project is finished",
-  "expectedResult" : "The transfer form stays open and says transfers.projectFinished; no money moves (AC-04.1)",
+  "expectedResult" : "The transfer form stays open and says projects.projectFinished, the one sentence for a finished project (findings row 529); no money moves (AC-04.1)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",

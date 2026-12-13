@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzw",
+  "description" : "A contract payment sent while its figures are still loading is kept",
+  "expectedResult" : "A payment of 300 into Earthworks, a contract of 1,000, is typed and Send is pressed at once, while the figures that leaving the amount asks for have not answered: the entry is kept, saying expenses.sent, the entry of 300.00 in the details panel, not dropped with no word (findings row 534)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 534",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 05:08:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 05:08:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}
