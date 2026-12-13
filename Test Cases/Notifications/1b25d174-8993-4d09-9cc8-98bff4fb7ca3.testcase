@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "The welcome opens the project's Home",
+  "expectedResult" : "A person the manager added signs in on the web: Notifications holds «أُضفت إلى المشروع…», and opening it brings the project's Home in front (redix-api #124 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #124 R3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}

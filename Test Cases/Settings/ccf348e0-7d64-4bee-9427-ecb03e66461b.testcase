@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "The email choices set on the web are kept",
+  "expectedResult" : "Settings › «البريد الإلكتروني» says «2 مفعّلة» and opens its panel with what it is for, no unproven hint, a tick for each kind named as the bell names it, the welcome and the day's withdrawals ticked; entrySubmitted and entryApproved ticked, the welcome unticked and saved, its line says «3 مفعّلة» and the API keeps the three (redix-api #124 R7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #124 R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}
