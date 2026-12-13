@@ -1,0 +1,17 @@
+{
+  "order" : "zd",
+  "description" : "An entry or an account of another project is not found by its address, and Change says the entry cannot be changed",
+  "expectedResult" : "The manager of one project asks for another project's waiting entry and bank account by their addresses: the entry's panel and its change, the account's panel, Disable and Edit answer 404, and Quick add on that entry's Change says approvals.unknownEntry; the other project's account stays active and its entry 300.00 (redix-api #166, #168)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #166, #168",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}
