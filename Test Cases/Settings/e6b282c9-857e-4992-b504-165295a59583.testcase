@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "My email refuses an email another account holds with its words, and sends no code",
+  "expectedResult" : "My email given the email of another account says users.emailTaken, keeps the email typed and asks no code (redix-api #175)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #175",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}
