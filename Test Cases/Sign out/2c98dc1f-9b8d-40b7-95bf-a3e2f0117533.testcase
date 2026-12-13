@@ -1,0 +1,17 @@
+{
+  "order" : "n",
+  "description" : "A session ended elsewhere answers the next form sent with the sign-in form saying the session expired, and keeps nothing",
+  "expectedResult" : "The web's session is signed out through the API while Add entry is filled; Send answers the whole shell with the sign-in form saying signIn.sessionExpired, and the project holds no entry (#161 S2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#161 S2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-062",
+  "testData" : "",
+  "preConditions" : ""
+}

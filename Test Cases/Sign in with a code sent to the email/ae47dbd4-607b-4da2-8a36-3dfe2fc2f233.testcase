@@ -1,0 +1,17 @@
+{
+  "order" : "z",
+  "description" : "The sign-in says there is no connection when its request never reaches the server, the email kept",
+  "expectedResult" : "Send code whose request never leaves the browser shows signIn.noConnection in the form's line, keeps the email typed, and asks no code (findings row 386)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 386",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

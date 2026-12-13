@@ -1,0 +1,17 @@
+{
+  "order" : "zo",
+  "description" : "A mobile typed in Arabic digits signs in",
+  "expectedResult" : "A person's mobile typed in Arabic digits asks for the code sent to their email, and the code opens the shell in their name (#107 R6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#107 R6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

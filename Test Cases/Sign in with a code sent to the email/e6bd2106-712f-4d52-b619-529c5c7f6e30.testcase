@@ -1,0 +1,17 @@
+{
+  "order" : "zn",
+  "description" : "The browser keeps one install id for every sign-in",
+  "expectedResult" : "The first sign-in keeps an install id in the browser; signed out and in again, the browser holds the same one (#190 D14)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#190 D14",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}

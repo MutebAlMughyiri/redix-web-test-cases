@@ -1,0 +1,17 @@
+{
+  "order" : "zp",
+  "description" : "An access cookie gone with time is renewed from the session, the person still signed in",
+  "expectedResult" : "With its access cookie gone, as the browser drops it once its time is out, a reload opens the shell in the person's name, sets a new access cookie and a new refresh one (#161 S2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#161 S2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
