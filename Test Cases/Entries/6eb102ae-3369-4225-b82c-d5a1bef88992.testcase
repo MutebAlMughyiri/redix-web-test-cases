@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzz",
+  "description" : "The file zone's hint names the picture and PDF sizes the configuration allows",
+  "expectedResult" : "The hint reads attachments.fileLimits with pictureLimitBytes and fileLimitBytes from GET /config, in megabytes",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#218 P3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 21:46:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 21:46:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : "A project with no entries"
+}

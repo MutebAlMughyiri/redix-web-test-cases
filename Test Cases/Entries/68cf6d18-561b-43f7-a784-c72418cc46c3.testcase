@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzy",
+  "description" : "A file set on Add entry's drop zone is chosen, and the zone spans its field",
+  "expectedResult" : "The zone holds invoice.pdf; it is as wide as its field",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#218 P3",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 21:46:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 21:46:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "invoice.pdf",
+  "preConditions" : "A project with no entries"
+}

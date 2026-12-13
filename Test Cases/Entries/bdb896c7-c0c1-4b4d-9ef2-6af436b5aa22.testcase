@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzx",
+  "description" : "Send for approval and Save draft stay in view at the bottom of a long Add entry, and the last field scrolls clear of them",
+  "expectedResult" : "With Add entry longer than its tab, Send for approval and Save draft are in view; the file zone scrolled into view sits above them",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#218 P2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 21:46:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 21:46:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "A window 1366 x 500; the table Excavation",
+  "preConditions" : "A project with no entries"
+}
