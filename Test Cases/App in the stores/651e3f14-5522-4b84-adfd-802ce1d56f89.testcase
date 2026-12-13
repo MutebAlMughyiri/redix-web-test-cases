@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "The sign-in names the App Store, Google Play and AppGallery, and a store whose listing is set opens it in a new tab",
+  "expectedResult" : "In English the line reads signIn.stores then App Store · Google Play · AppGallery; Google Play is a link to the listing dev names, opening in a new tab (target _blank, rel noopener)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#162 R1, R2, R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 21:36:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 21:36:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "Stores__GooglePlay = https://play.google.com/store/apps/details?id=redix.made.up",
+  "preConditions" : "Dev's run names a Google Play listing and leaves the App Store and AppGallery empty"
+}

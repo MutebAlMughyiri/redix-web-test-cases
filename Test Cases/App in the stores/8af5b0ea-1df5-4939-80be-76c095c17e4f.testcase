@@ -1,0 +1,17 @@
+{
+  "order" : "b",
+  "description" : "A store with no listing stands gray, no link, saying REDIX is not in it yet; its name is the store's own, also in Arabic",
+  "expectedResult" : "On the Arabic sign-in the App Store and AppGallery are gray text, not links, aria-disabled, their title stores.notYet; their names read App Store and AppGallery",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#162 R5, R9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 21:36:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 21:36:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : "Dev's run leaves the App Store and AppGallery empty"
+}
