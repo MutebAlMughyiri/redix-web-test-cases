@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzo",
+  "description" : "Change fills a custom column with the value the entry keeps",
+  "expectedResult" : "An entry sent with Driver A in the custom column Driver, then Change on its panel: Add entry opens as Change entry with Driver A in that column (redix-api #166 D2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #166 D2",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:12:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:12:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

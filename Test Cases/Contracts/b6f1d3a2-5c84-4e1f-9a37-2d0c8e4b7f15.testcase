@@ -1,0 +1,17 @@
+{
+  "order" : "zz",
+  "description" : "A contracts form sending several documents at once keeps every one",
+  "expectedResult" : "Edit on Earthworks with scope.txt and drawings.txt chosen together, then Save: the contract's panel lists both files, each once (UC-020, attachments.FormFiles)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-020",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:12:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:12:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}
