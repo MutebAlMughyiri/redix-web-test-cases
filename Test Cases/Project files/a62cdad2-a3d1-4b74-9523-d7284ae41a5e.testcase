@@ -1,7 +1,7 @@
 {
   "order" : "o",
-  "description" : "Load file takes a JSON file and refuses one that is no project file with its words",
-  "expectedResult" : "Load file asks the browser for a .json file, and a JSON that is not a REDIX project file is refused with the words of projects.loadFile.notAProjectFile (notAProjectFile, redix-api #107 D8)",
+  "description" : "Load file takes a JSON file or a workbook and refuses one that is no project file with its words",
+  "expectedResult" : "Load file asks the browser for a .json file or a workbook (.xlsx, redix-api #199), and a JSON that is not a REDIX project file is refused with the words of projects.loadFile.notAProjectFile (notAProjectFile, redix-api #107 D8)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
   "module" : "UC-071",
   "testData" : "",
   "preConditions" : ""

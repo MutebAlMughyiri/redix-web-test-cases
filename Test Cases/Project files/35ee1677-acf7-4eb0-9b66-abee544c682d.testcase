@@ -1,0 +1,17 @@
+{
+  "order" : "pnnnp",
+  "description" : "Import a workbook lists every refused row with its place",
+  "expectedResult" : "A workbook whose «البنود» names two tables, Tiles and Paint, on sheets it lacks: Import a file says nothing was saved and lists both, «Finishing · Floors · Tiles» and «Finishing · Floors · Paint», each saying its sheet is not in the workbook, and offers no confirm (redix-api #199 R4, D8)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #199 R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:43:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
