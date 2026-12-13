@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "With Telegram on a mobile's code goes to it with nothing to choose",
+  "expectedResult" : "With Telegram on, a mobile goes to the Telegram code form: where the code went, the first-time steps and Open REDIX's bot; no choice of way and no WhatsApp, which went (the owner, 13 Dec 2026)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #215 R4, findings row 556",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 19:52:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
