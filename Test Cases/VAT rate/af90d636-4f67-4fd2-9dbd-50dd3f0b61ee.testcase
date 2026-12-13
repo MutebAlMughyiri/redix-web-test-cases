@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "Whoever holds ChangeVatRate changes the rate in Settings, and its line under the field says from and to; the same rate again adds none",
+  "expectedResult" : "Settings shows VAT rate 15%; its panel shows 15 with the line saying every VAT statement downloaded from now on is worked out at it, older periods too; 16 saved, the subtitle reads 16% and the newest line under the field says from 15 to 16; Save again with 16 adds no line; 15 is put back (redix-api #198 R1, R2, R5, R9, G3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #198 R1 R2 R5 R9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 22:02:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:02:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "16, then 15 put back",
+  "preConditions" : "Signed in as the admin the server was started with, who holds ChangeVatRate"
+}

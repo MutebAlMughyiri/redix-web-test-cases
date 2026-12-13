@@ -1,7 +1,7 @@
 {
   "order" : "zs",
-  "description" : "A request never asks for approving projects nor for reading the project",
-  "expectedResult" : "Ask for permissions offers no tick for approving projects, the admin's alone, and its tick for reading the project is disabled, which a request cannot change (invalidPermission, redix-api #107 D8)",
+  "description" : "A request never asks for a server-wide permission nor for reading the project",
+  "expectedResult" : "Ask for permissions offers no tick for approving projects or changing the VAT rate, the server-wide ones, and its tick for reading the project is disabled, which a request cannot change (invalidPermission, redix-api #107 D8, #198 G7)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 01-12-2026 At 10:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:01:00 [Asia/Riyadh]",
   "module" : "UC-007",
   "testData" : "",
   "preConditions" : ""

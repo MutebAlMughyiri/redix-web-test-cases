@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "Without ChangeVatRate the rate and its changes show, the field and Save gray saying which permission they need, and a rate sent is refused",
+  "expectedResult" : "A project's manager sees VAT rate 15% in Settings and its panel with 15 and its changes; the field and Save are disabled, Save saying it needs «تغيير نسبة ضريبة القيمة المضافة»; 16 sent past the gray button is refused «تعذّر حفظ النسبة.» and the rate stays 15% (redix-api #198 R7)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #198 R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 22:02:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:02:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "",
+  "preConditions" : "A new manager of a project, who holds no server-wide permission"
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "b",
+  "description" : "A rate over 100, with three decimals, or no number is refused with its words, and the rate stays",
+  "expectedResult" : "150 saved is refused «النسبة رقم من 0 إلى 100، بمنزلتين عشريتين على الأكثر.» and the field keeps 150; the browser refuses 15.555 in the field; 15.555, abc and -1 sent past the browser are refused with the same words; signed in again, Settings still shows 15% (redix-api #198 R4, R6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #198 R4 R6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 22:02:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 22:02:00 [Asia/Riyadh]",
+  "module" : "UC-070",
+  "testData" : "150, 15.555, abc, -1",
+  "preConditions" : "Signed in as the admin the server was started with"
+}
