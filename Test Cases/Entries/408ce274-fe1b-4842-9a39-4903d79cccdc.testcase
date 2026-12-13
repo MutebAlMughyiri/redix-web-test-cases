@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzu",
+  "description" : "Add entry reads an amount typed in Arabic digits",
+  "expectedResult" : "The amount typed as ١٬٥٠٠ passes the field's own check, and Send keeps an entry of 1,500.00 sent for approval (redix-api #107 R6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #107 R6",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

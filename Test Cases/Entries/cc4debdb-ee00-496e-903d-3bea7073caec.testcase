@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzt",
+  "description" : "Add entry offers every active account on a revenue table, and on an expenses table only those the person may pay from",
+  "expectedResult" : "A member recording expenses and revenue but not charging any account opens Add entry: Excavation offers no Bank, which they do not hold; Partner A of «رأس المال» offers Bank, as revenue may come into any active account (BRS open question 4, findings row 357)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "BRS open question 4, findings row 357",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

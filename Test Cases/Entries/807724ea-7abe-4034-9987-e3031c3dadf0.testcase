@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzv",
+  "description" : "A contract payment past the contract's value is kept saying it goes past the value",
+  "expectedResult" : "A payment of 1,200 into Earthworks, a contract of 1,000, warns past the value in the form, then Send keeps it, saying contractorPayments.savedOverrun, the entry of 1,200.00 in the details panel (BR-04)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "BR-04",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

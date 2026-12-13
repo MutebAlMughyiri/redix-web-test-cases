@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzs",
+  "description" : "An entry saved after the project was finished says the project is finished, and nothing is kept",
+  "expectedResult" : "Add entry is filled on Excavation, the project is closed, then Send: the form says expenses.projectFinished, keeps what was typed, and the project holds no entry (AC-04.1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "AC-04.1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzr",
+  "description" : "Quick add is refused for whoever may not add suppliers, and no supplier is added",
+  "expectedResult" : "A member holding «تسجيل المصروفات» but not «إضافة مورد» posts Quick add to /entry/supplier: 403, and the project holds no supplier of that name (UC-019)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-019",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-019",
+  "testData" : "",
+  "preConditions" : ""
+}

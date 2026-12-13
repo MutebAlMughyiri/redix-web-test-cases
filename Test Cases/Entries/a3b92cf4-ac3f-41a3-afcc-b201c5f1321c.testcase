@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzp",
+  "description" : "A form whose body cannot be read is not found on Add entry, Change and Quick add, and nothing changes",
+  "expectedResult" : "A body cut off before its multipart end, posted to /entry, to /entry/{id} of a waiting entry and to /entry/supplier, answers 404 each time; the project still holds the one entry, its amount 300.00 (redix-api #166)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #166",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}
