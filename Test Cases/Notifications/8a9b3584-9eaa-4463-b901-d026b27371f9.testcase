@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "A join approved opens the project's Home for the person let in, as the app's notification does",
+  "expectedResult" : "A newcomer whose request to join was approved opens the approval from Notifications: the project's Home is the tab in front, its title shown (redix-api findings row 535)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 535",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

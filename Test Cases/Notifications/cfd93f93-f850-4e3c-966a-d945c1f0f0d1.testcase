@@ -1,0 +1,17 @@
+{
+  "order" : "p",
+  "description" : "A request to join opens Join requests with the request in its list, as the app's notification does",
+  "expectedResult" : "A manager told of a newcomer's request to join opens it from Notifications: Join requests is the tab in front, the newcomer's name on the request's row (redix-api findings row 535)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 535",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
