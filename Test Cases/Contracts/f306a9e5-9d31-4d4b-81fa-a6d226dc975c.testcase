@@ -1,0 +1,17 @@
+{
+  "order" : "zzm",
+  "description" : "A contracts form whose second document is too large leaves neither file on disk",
+  "expectedResult" : "Editing a contract with scope.txt and a second file one byte over fileLimitBytes refuses the form with attachments.fileTooLarge, and the project keeps no file in its attachments folder: scope.txt, written before the second was refused, is removed with the refused change; saved again with scope.txt alone, the contract holds it and the folder its one file (findings row 341, the pi agent's coverage list UC-U09)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings row 341",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 18:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 18:10:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}
