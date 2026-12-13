@@ -1,0 +1,17 @@
+{
+  "order" : "zd",
+  "description" : "Edit opens an account's form with its name and no type, and saving renames it",
+  "expectedResult" : "Edit in Bank's panel opens the form holding Bank and no choice of type; saved as Main bank, the panel and the list both say Main bank (redix-api #168)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #168",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

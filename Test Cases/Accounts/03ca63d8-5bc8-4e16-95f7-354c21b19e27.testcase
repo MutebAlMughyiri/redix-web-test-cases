@@ -1,0 +1,17 @@
+{
+  "order" : "zc",
+  "description" : "An account action there is none of, or one on an account already deleted, is not found",
+  "expectedResult" : "For an unused account Reserve, /account/{id}/archive answers 404; the first /account/{id}/delete deletes it, the second answers 404; Bank alone is left (redix-api #168)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #168",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

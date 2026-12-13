@@ -1,0 +1,17 @@
+{
+  "order" : "ze",
+  "description" : "Whoever may not add, edit, disable or delete accounts is refused each by its address, and no account changes",
+  "expectedResult" : "A member holding what every member holds posts New account, Edit, Disable, Enable and Delete by their addresses: 403 each time, and Bank stays alone, named Bank and active (redix-api #168, #208 R1)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #168, #208 R1",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
