@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "A day's notice opens the entries entered that day",
+  "expectedResult" : "Opening the «سحوبات اليوم جاهزة لمراجعتك» row in the bell shows the Entries tab with «تاريخ الإدخال» from and to on its day, purchases and contractor payments ticked and revenue not, the person's purchase among the rows (redix-api #121 R2, R12)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #121 R2, R12",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 14-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 14-12-2026 At 00:30:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
