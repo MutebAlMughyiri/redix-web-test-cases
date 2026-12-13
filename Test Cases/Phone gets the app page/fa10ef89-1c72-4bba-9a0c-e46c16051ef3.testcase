@@ -1,0 +1,17 @@
+{
+  "order" : "b",
+  "description" : "A computer's browser gets the sign-in, never the phone page",
+  "expectedResult" : "The sign-in form shows; there is no phone page",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#176 R3, R5",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 21:42:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 21:42:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "A laptop's Chrome, 1366 x 700",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "a",
+  "description" : "A phone's browser gets the page naming the app's stores, not the sign-in",
+  "expectedResult" : "The phone page shows phone.title, phone.why, the stores line of #162, Open the web anyway and its hint; there is no sign-in form",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#176 R1, R2, R4",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 21:42:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 21:42:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "A phone's Chrome User-Agent (Android, Mobile), 412 x 915, touch",
+  "preConditions" : ""
+}

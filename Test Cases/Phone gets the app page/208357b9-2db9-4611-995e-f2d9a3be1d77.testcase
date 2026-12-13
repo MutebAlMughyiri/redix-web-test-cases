@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "Open the web anyway opens the sign-in on the phone and keeps the choice there",
+  "expectedResult" : "Open the web anyway opens the sign-in and sets the redix_phone cookie to web; opening the address again still opens the sign-in",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#176 R7",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 21:42:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 21:42:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "A phone's Chrome User-Agent (Android, Mobile), 412 x 915, touch",
+  "preConditions" : ""
+}
