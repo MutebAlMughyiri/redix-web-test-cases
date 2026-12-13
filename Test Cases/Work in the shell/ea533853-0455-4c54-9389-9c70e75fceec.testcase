@@ -1,0 +1,17 @@
+{
+  "order" : "zc",
+  "description" : "A form another site posts is refused before it does anything",
+  "expectedResult" : "Sign out posted with the Origin of another site, or with Sec-Fetch-Site cross-site, answers 403, and a reload finds the person still signed in (#161 R17)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#161 R17",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "ze",
+  "description" : "A report tab left open in a project the person no longer works in is titled by its page's word",
+  "expectedResult" : "A person in two projects, the second their default, opens Excavation's report in the first: the tab says Excavation. Taken out of the first project, they reload into the second, and the tab says «البند», its page's word (the owner 23 Nov 2026)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 23 Nov 2026",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

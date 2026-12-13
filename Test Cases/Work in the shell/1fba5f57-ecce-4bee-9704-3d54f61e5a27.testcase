@@ -1,0 +1,17 @@
+{
+  "order" : "zg",
+  "description" : "The shell's stylesheet and script are served from addresses kept a year, and a file the web has not is not found",
+  "expectedResult" : "The stylesheet and htmx the page names answer 200 with their own types and Cache-Control public, max-age=31536000, immutable; /assets/redix.css, a name without its hash, answers 404 (#80 D9)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#80 D9",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

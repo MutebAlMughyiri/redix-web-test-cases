@@ -1,0 +1,17 @@
+{
+  "order" : "zf",
+  "description" : "A record's panel of a page the person may not open is refused by its address",
+  "expectedResult" : "The panels of an account, a supplier, a contract, a payment method, a person and Add document answer 200 to the manager and 403 to a member holding nothing beyond reading the project (redix-api #208 R10)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #208 R10",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

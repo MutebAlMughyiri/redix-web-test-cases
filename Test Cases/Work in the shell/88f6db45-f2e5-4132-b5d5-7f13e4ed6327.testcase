@@ -1,0 +1,17 @@
+{
+  "order" : "zd",
+  "description" : "A tab no feature opens is not found, and the shell keeps its tabs",
+  "expectedResult" : "/tab/nothing answers 404; a reload shows Home in front and no tab of that name (#161 R5, R15)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#161 R5, R15",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}
