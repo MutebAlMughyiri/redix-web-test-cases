@@ -1,0 +1,17 @@
+{
+  "order" : "w",
+  "description" : "A receipt's link in an item report's workbook opens its file without signing in, and a changed or unknown link is not found",
+  "expectedResult" : "Excavation's workbook, taken from its report, links its entry's invoice at /files/{link}; opened by a browser nobody signed in to, the link hands the invoice over; the same link with one letter changed, and /files/nothing, answer 404 (redix-api #171, the owner 23 Nov 2026)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #171, the owner 23 Nov 2026",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}
