@@ -1,0 +1,17 @@
+{
+  "order" : "e",
+  "description" : "With either way on an email still signs in by its emailed code",
+  "expectedResult" : "With either way on, an email gets its code by email, with nothing to choose, and signs in",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #215 R17",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 02:30:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "",
+  "preConditions" : ""
+}
