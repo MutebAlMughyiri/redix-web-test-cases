@@ -1,0 +1,17 @@
+{
+  "order" : "zh",
+  "description" : "A page sets where it may be framed, sent and embedded, and the files it shows keep only what every answer carries",
+  "expectedResult" : "The shell answers Content-Security-Policy frame-ancestors none; base-uri none; form-action self; object-src none; the shell and its stylesheet each answer X-Content-Type-Options nosniff and Referrer-Policy same-origin; the stylesheet answers no Content-Security-Policy, so a PDF the web shows in its own frame still shows (findings rows 520, 550)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "findings rows 520 550",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 17:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 17:40:00 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}
