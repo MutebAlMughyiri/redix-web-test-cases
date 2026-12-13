@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "Gray text stands at 4.5 to 1 or more against what is behind it, in the light theme and the dark",
+  "expectedResult" : "Findings row 553: Registered projects, gray for a project's manager, has its text at 4.5:1 or more against the first background behind it, WCAG AA, with the light theme chosen and with the dark",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #218 P1, findings row 553",
+  "groups" : [],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 13-12-2026 At 18:32:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 13-12-2026 At 18:32:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}
