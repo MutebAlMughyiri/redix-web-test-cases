@@ -1,0 +1,19 @@
+{
+  "order" : "x",
+  "description" : "Approve takes a registered project off Registered projects",
+  "expectedResult" : "The admin approves a project a new person registered from Registered projects in Settings: its card leaves the list",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3, #175",
+  "groups" : [
+    "UC-006"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

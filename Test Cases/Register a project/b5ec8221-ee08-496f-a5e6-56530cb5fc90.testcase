@@ -1,0 +1,19 @@
+{
+  "order" : "z",
+  "description" : "A rejection whose reason is blank keeps its sheet saying why, and the project still waits",
+  "expectedResult" : "A rejection sent with a blank reason answers the sheet again with the API's refusal, and the project's card stays in Registered projects",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3, #175",
+  "groups" : [
+    "UC-006"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}
