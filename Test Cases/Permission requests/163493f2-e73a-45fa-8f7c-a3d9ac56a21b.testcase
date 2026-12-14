@@ -1,0 +1,19 @@
+{
+  "order" : "zza",
+  "description" : "A request or a rejection sent with no reason is refused by its address, saying the reason is needed",
+  "expectedResult" : "A request posted with no reason answers the Send form saying a reason is needed; a rejection of a waiting request posted with no reason answers the reject sheet with its refusal saying a reason is needed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-008"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}

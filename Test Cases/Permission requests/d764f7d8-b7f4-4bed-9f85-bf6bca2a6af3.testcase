@@ -1,0 +1,19 @@
+{
+  "order" : "zz",
+  "description" : "A member asks to be given a permission they lack, and My permissions says what the request adds",
+  "expectedResult" : "A member holding only the every-member permissions ticks Generate reports and sends the request with its reason: My permissions says it was sent, and the request names Generate reports in its To add line",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-008"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,19 @@
+{
+  "order" : "zzb",
+  "description" : "Deciding a request without its permission, one that is not waiting, an unknown decision, and withdrawing outside a project are refused by their addresses",
+  "expectedResult" : "As the manager, the reject sheet and Approve of a request that is not waiting answer 404, and an unknown decision answers 404; as a member without the decision permissions, the reject sheet answers 404 and Approve 403; a person in no project withdrawing answers 404; the request still waits",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-008"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}
