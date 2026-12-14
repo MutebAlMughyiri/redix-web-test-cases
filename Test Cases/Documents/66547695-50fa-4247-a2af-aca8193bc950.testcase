@@ -1,0 +1,19 @@
+{
+  "order" : "u",
+  "description" : "A document form sent without a file is answered with its form saying a file is required",
+  "expectedResult" : "Add document sent by its address with a name and no file answers its form saying a file is required, and Documents keeps nothing",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-064"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 03:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 03:45:00 [Asia/Riyadh]",
+  "module" : "UC-064",
+  "testData" : "",
+  "preConditions" : ""
+}

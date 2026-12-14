@@ -1,0 +1,19 @@
+{
+  "order" : "v",
+  "description" : "Adding or removing a document without its permission, one the project does not hold, and any document outside a project are refused by their addresses",
+  "expectedResult" : "For a document the project does not hold, its panel and Remove answer 404; for whoever only sees documents, Add document's form answers 404, adding 403 and removing 403; for a person in no project, adding, removing and the file answer 404; the document stays",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-064"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 03:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 03:45:00 [Asia/Riyadh]",
+  "module" : "UC-064",
+  "testData" : "",
+  "preConditions" : ""
+}
