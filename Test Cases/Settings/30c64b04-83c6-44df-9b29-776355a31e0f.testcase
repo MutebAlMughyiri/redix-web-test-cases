@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "redix-api #218 P1, findings row 553",
-  "groups" : [],
+  "groups" : [ "UC-010" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 18:32:00 [Asia/Riyadh]",

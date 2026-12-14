@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "findings rows 520 550",
-  "groups" : [],
+  "groups" : [ "#161" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 17:40:00 [Asia/Riyadh]",

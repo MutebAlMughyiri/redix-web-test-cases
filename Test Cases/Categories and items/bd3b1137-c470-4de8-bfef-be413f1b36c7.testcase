@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "redix-api #193 G16; the owner, 7 Dec 2026, replacing D30",
-  "groups" : [],
+  "groups" : [ "UC-012" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 04-12-2026 At 05:30:00 [Asia/Riyadh]",

@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "MEDIUM",
   "reference" : "UC-049, UC-015",
-  "groups" : [],
+  "groups" : [ "UC-049" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",

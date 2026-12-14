@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "#176 R3, R5",
-  "groups" : [],
+  "groups" : [ "UC-002" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 21:42:00 [Asia/Riyadh]",

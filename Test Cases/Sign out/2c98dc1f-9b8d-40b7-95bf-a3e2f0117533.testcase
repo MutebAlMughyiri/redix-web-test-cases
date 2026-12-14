@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "#161 S2",
-  "groups" : [],
+  "groups" : [ "UC-062" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 13-12-2026 At 03:44:49 [Asia/Riyadh]",

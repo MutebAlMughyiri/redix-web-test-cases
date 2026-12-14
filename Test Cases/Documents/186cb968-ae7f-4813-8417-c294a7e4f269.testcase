@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "UC-064, redix-api findings row 305",
-  "groups" : [],
+  "groups" : [ "UC-064" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 23-11-2026 At 06:00:00 [Asia/Riyadh]",

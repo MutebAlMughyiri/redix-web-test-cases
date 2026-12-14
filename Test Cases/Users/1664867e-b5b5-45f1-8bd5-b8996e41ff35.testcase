@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "UC-007, BR-29, redix-api findings row 298",
-  "groups" : [],
+  "groups" : [ "UC-008" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 23-11-2026 At 09:00:00 [Asia/Riyadh]",

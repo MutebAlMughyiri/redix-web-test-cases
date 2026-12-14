@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "UC-015, redix-api #168",
-  "groups" : [],
+  "groups" : [ "UC-015" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Sunday 22-11-2026 At 19:10:00 [Asia/Riyadh]",

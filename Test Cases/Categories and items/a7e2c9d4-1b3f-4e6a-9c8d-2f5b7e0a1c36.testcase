@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "redix-api #196 R1, R5; the owner, 7 Dec 2026",
-  "groups" : [],
+  "groups" : [ "UC-012" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 23-11-2026 At 11:30:00 [Asia/Riyadh]",

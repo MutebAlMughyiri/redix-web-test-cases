@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "findings rows 308, 319, 321",
-  "groups" : [],
+  "groups" : [ "#161" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 23-11-2026 At 08:00:00 [Asia/Riyadh]",
