@@ -1,0 +1,19 @@
+{
+  "order" : "q",
+  "description" : "The approval history tells an entry rejected with its reason",
+  "expectedResult" : "An entry of 200 rejected for a duplicate invoice: the approval history holds one rejected line, which says the reason",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-032"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:15:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}

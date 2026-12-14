@@ -1,0 +1,19 @@
+{
+  "order" : "zf",
+  "description" : "The account history tells an account renamed with the name it had, who was given its custody, a transfer and a check of the balances",
+  "expectedResult" : "Bank renamed Main bank, a cash custody given to the manager, a transfer of 50 from the bank to it and a check of both balances: the account history says the name was Bank, names the manager as custodian, tells the transfer of 50.00 and one check",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-015"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:15:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
