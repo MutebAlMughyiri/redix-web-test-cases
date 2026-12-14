@@ -1,0 +1,19 @@
+{
+  "order" : "zzp",
+  "description" : "A contract the project does not hold, an action there is none of, New contract without adding contracts and an action without its permission are refused by their addresses",
+  "expectedResult" : "A contract's panel and Disable for an id the project does not hold, and an action Contracts has none of, answer 404; New contract for whoever may only see contracts answers 404 and Disable 403, and the contract stays active",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3, #208 R3",
+  "groups" : [
+    "UC-020"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,19 @@
+{
+  "order" : "zzo",
+  "description" : "A contract's panel says what waits and what will remain once it is approved, and its unit price by its quantity or alone",
+  "expectedResult" : "A contract of value 100 with a payment of 40 waiting: its panel says 40.00 waits and 60.00 will remain once approved; saved with a unit price of 25 and a quantity of 4 it says 25 × 4, and with the quantity emptied 25 alone (findings row 297)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3, findings row 297",
+  "groups" : [
+    "UC-020"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,19 @@
+{
+  "order" : "zzn",
+  "description" : "Contracts' filter counts every contract, those past their value and those with none, and the one chosen narrows the list",
+  "expectedResult" : "A contract of value 100 paid 150, approved: Contracts' filter offers every contract · 1, past their value · 1 and with no value · 0, and choosing with no value leaves Contracts saying it holds none",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3, #183",
+  "groups" : [
+    "UC-020"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}
