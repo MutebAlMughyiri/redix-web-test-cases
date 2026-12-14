@@ -1,7 +1,7 @@
 {
   "order" : "zf",
-  "description" : "The account history tells an account renamed with the name it had, who was given its custody, a transfer and a check of the balances",
-  "expectedResult" : "Bank renamed Main bank, a cash custody given to the manager, a transfer of 50 from the bank to it and a check of both balances: the account history says the name was Bank, names the manager as custodian, tells the transfer of 50.00 and one check",
+  "description" : "The account history tells an account renamed with the name it had, who was handed its custody, a transfer and a check of the balances",
+  "expectedResult" : "A bank holding 200 renamed Main bank, a cash custody made for the manager and handed to another member, a transfer of 50 from the bank to it and a check of both balances: the account history says the name was Bank, names the member as custodian, tells the transfer of 50.00 and one check",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
