@@ -1,0 +1,19 @@
+{
+  "order" : "zzzzzc",
+  "description" : "A number column's value is sent with the entry and Change brings it back",
+  "expectedResult" : "An entry sent with 12.5 in its number column Truck load: it is sent, and Change fills Truck load with 12.5",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-022"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:10:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

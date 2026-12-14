@@ -1,0 +1,19 @@
+{
+  "order" : "zzzzzb",
+  "description" : "Add entry says no account is offered when the payment method chosen pays from none the person may use",
+  "expectedResult" : "A payment method paying only from a disabled account, chosen on Add entry: sending the entry says no account is offered",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-022"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:10:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

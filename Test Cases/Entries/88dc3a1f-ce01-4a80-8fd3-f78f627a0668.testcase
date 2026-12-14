@@ -1,0 +1,19 @@
+{
+  "order" : "zzzzze",
+  "description" : "Quick add takes a search of digits as the VAT number, and a supplier with no name is refused by its address",
+  "expectedResult" : "A supplier search of 300000000000003 opens Quick add with it as the VAT number and the name empty; a quick add posted with no name answers saying the name is invalid",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-019"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:10:00 [Asia/Riyadh]",
+  "module" : "UC-019",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,19 @@
+{
+  "order" : "zzzzza",
+  "description" : "An invoice kept by a refused entry is sent with it once the entry is put right",
+  "expectedResult" : "An entry with invoice.pdf chosen and an amount of 0 is refused saying the amount is invalid, and the form says invoice.pdf is kept; with 900 it is sent, and the entry's panel holds invoice.pdf",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-022"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:10:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}
