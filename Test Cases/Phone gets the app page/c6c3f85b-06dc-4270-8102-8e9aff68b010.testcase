@@ -1,0 +1,17 @@
+{
+  "order" : "d",
+  "description" : "Each browser gets its page by what it says it is",
+  "expectedResult" : "The web's address asked by Safari on an iPhone and by Chrome on an Android phone answers the phone page; asked by Safari on an iPad, by Chrome on a computer, and by Chrome on a phone asking for the desktop site (a computer's User-Agent, Sec-CH-UA-Mobile ?0), it answers the sign-in (#176 AC1, AC2, AC4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "#176 R4, R5, D2",
+  "groups" : [ "UC-002" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 13:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 13:10:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "Each browser's own User-Agent, as it sends it",
+  "preConditions" : ""
+}

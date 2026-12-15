@@ -1,0 +1,17 @@
+{
+  "order" : "c",
+  "description" : "On a window 360 pixels wide the stores' line wraps and the page does not scroll sideways",
+  "expectedResult" : "The sign-in in a window 360 pixels wide shows the stores' line whole, wrapped inside the card, and the page is no wider than the window (#162 AC3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#162 R7",
+  "groups" : [ "UC-002" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 13:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 13:10:00 [Asia/Riyadh]",
+  "module" : "UC-002",
+  "testData" : "A window 360 x 700",
+  "preConditions" : ""
+}

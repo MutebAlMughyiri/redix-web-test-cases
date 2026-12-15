@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "A notice's emailed link opens its notification after the sign-in",
+  "expectedResult" : "The manager's waiting entry is rejected with Wrong amount; the notification's link, /notification/<its id>/open, opened with no one signed in shows the sign-in, and signing in there opens the notification itself: Entries in front with the entry's panel saying Wrong amount (redix-api #124 AC4)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #124 AC4",
+  "groups" : [ "UC-077" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 13:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 13:00:00 [Asia/Riyadh]",
+  "module" : "UC-077",
+  "testData" : "",
+  "preConditions" : ""
+}
