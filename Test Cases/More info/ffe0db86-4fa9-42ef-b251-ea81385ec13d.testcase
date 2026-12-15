@@ -1,0 +1,19 @@
+{
+  "order" : "zzb",
+  "description" : "A unit added in More info is renamed and removed from its row",
+  "expectedResult" : "Unit B7 added; its Rename opens holding B7, saved as B8 the row says B8; its Remove, confirmed, takes the row away",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-006"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:55:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:55:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

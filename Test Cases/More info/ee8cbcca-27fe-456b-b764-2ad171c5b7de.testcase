@@ -1,0 +1,19 @@
+{
+  "order" : "zzc",
+  "description" : "More info's forms refuse a form or a unit there is none of and a change without its permission by their addresses, and a name too long keeps what was typed saying why",
+  "expectedResult" : "As the manager, an unknown form and a unit id the project does not hold answer 404, to open or to keep; a name one letter past the limit answers the form saying the name is invalid and holding what was typed; a member renaming the project answers 403",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-006"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:55:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:55:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}
