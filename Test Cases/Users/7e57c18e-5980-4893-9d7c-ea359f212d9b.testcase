@@ -1,0 +1,19 @@
+{
+  "order" : "zzc",
+  "description" : "Keeping a tick on Permissions is refused by its address for no person, a table that is no table, without its permission, or signed out; taking Read project takes the person out",
+  "expectedResult" : "As the manager, a tables tick for no person and for a table that is no table answer 404; as a member without Tick tables, 403; signed out, the sign-in form; taking Read project from a member answers 200 and they leave Users",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-008"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:35:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:35:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}

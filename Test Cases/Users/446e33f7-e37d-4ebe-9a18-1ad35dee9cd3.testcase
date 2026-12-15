@@ -1,0 +1,19 @@
+{
+  "order" : "zzb",
+  "description" : "A table ticked on a person's Permissions is kept at once; once they may tick tables, they see every table and its ticks are gray",
+  "expectedResult" : "On a new member's Permissions, the Excavation table's tick turns at once and stays turned when Permissions opens again; once Tick tables is ticked for them, the tables' hint says they see every table and the Excavation tick is gray",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-008"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:35:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:35:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}
