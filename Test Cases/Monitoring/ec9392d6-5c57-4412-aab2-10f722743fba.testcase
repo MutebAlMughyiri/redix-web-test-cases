@@ -1,0 +1,19 @@
+{
+  "order" : "b",
+  "description" : "A member without SeeMonitoring sees Monitoring gray, saying which permission it needs",
+  "expectedResult" : "A project's manager, holding no server-wide permission, sees «المراقبة» in Shared settings as no link, aria-disabled, its title «يحتاج الصلاحية «يرى المراقبة»» (redix-api #151 R24, D12)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #151 R24, D12",
+  "groups" : [
+    "monitoring"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:12:05 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:12:05 [Asia/Riyadh]",
+  "module" : "monitoring",
+  "testData" : "",
+  "preConditions" : "A new manager of a project, who holds no server-wide permission"
+}
