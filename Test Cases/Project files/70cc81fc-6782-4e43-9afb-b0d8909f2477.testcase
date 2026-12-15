@@ -1,0 +1,19 @@
+{
+  "order" : "zl",
+  "description" : "Import and Retrieve with no file, another step, without their permissions or signed out, and the tables and archive without theirs, are refused by their addresses",
+  "expectedResult" : "As the manager, Import and Retrieve posted with no file say a file is needed, and another step answers 404; as a member without the file permissions, Import answers 403 and the tables workbook and the archive 404; signed out, Import answers the sign-in form",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-071"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:10:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

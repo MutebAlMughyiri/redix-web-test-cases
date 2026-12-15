@@ -1,0 +1,19 @@
+{
+  "order" : "zk",
+  "description" : "A file holding an entry row brings the entry in and says how many entries in how many tables",
+  "expectedResult" : "A project file with one row of 75 in a new table, from the Bank account, dated yesterday: confirmed, Import a file says it recorded 1 entry in 1 table",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-071"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:10:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
