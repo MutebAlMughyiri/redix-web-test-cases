@@ -1,0 +1,17 @@
+{
+  "order" : "xn",
+  "description" : "The item reports' search keeps an item holding the text, and hides a category none holds",
+  "expectedResult" : "Typed in the item reports' search, part of an item's name keeps its category with that item; a text no item and no category holds hides every category",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, #141 batch 3",
+  "groups" : [ "UC-050" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

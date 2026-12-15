@@ -1,0 +1,17 @@
+{
+  "order" : "zzpnn",
+  "description" : "A contract's report says its value, what was paid and what remains, and is refused to whoever may not see contract reports",
+  "expectedResult" : "Report in a contract's panel opens its report, whose line says the contract's value, what was paid and what remains; a member without the permission to see contract reports opens it by its address to the reason alone",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-020, UC-050, #106 R9, #141 batch 3",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}
