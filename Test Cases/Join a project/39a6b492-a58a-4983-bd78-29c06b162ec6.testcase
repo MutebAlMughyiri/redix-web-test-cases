@@ -1,0 +1,19 @@
+{
+  "order" : "zzb",
+  "description" : "A join request is refused by its address with no reason, signed out, outside the project, without the permission to decide it, or once it is not waiting",
+  "expectedResult" : "As the manager, a join request's tab for a request not waiting brings Join requests in its place and its Reject answers 404; rejecting with no reason says a reason is needed; a member approving answers 403, a person in no project 404, and signed out the sign-in form; the request still waits",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-075"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:50:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

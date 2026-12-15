@@ -1,0 +1,19 @@
+{
+  "order" : "zza",
+  "description" : "Access existing project says why a project that does not exist cannot be joined",
+  "expectedResult" : "A newcomer sends the UUID of no project: the page says there is no such project, and they have no request",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-075"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:50:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}
