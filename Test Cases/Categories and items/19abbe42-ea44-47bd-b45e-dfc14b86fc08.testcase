@@ -1,0 +1,19 @@
+{
+  "order" : "zzzzzab",
+  "description" : "Items is refused by its address for a line the project does not hold, a popup there is none of, and whoever may not change the structure",
+  "expectedResult" : "As the manager, the popup and Rename of a main category the project does not hold, a category's Change side popup and a reorder of a category whose id is no UUID answer 404; a member who only sees the structure adding a main category or reordering lines or items answers 403",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-012"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 08:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 08:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

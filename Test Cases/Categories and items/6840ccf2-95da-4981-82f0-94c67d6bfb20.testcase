@@ -1,0 +1,19 @@
+{
+  "order" : "zzzzzaa",
+  "description" : "A main category is renamed from its menu, and a blank name sent by its address is refused in the popup that asked it",
+  "expectedResult" : "Finishing renamed Fit-out from its menu shows as Fit-out on Items; a blank name sent by address to a category's Rename, to New main category and to New item answers the popup saying the name is invalid, and nothing changes",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-012"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 08:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 08:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
