@@ -1,0 +1,19 @@
+{
+  "order" : "zz",
+  "description" : "A payment method the project does not hold, an action there is none of, and New payment method without its permission are refused by their addresses",
+  "expectedResult" : "As the manager, the panel and Disable of a payment method the project does not hold answer 404, and Rename of a new one 404; a member who only sees payment methods opening New payment method answers 404 and adding one 403",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-012"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:35:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:35:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
