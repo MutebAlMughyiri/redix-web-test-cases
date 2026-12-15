@@ -1,0 +1,17 @@
+{
+  "order" : "zlnn",
+  "description" : "A file naming its periodic report says its number once loaded",
+  "expectedResult" : "A file holding an entry row and its latest periodic report, number 3, says once loaded how many entries in how many tables and that report 3 came with them",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-071, redix-app #107, #141 batch 3",
+  "groups" : [ "UC-071" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}

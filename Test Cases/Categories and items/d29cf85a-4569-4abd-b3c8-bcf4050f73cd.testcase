@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzacn",
+  "description" : "A contract's value typed that is no number is refused",
+  "expectedResult" : "A contract table added with a value of letters is refused with the words of an invalid value, as the app refuses it before sending, and the item holds no new table",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-012, redix-api #197, #141 batch 3",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

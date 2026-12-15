@@ -1,0 +1,17 @@
+{
+  "order" : "xnn",
+  "description" : "A periodic report lists its revenue by category, and what waits on each side",
+  "expectedResult" : "Report 1 lists the revenue of each main category with its total, and under the surplus the expenses and the revenue still waiting for approval, each with how many and how much",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-053, BR-26, #141 batch 3",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
