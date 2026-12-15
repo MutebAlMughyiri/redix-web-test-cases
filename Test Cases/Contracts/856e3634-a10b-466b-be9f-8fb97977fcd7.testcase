@@ -1,7 +1,7 @@
 {
   "order" : "zzpnnnnnn",
   "description" : "An item's report lists a contract table with its payments' count, last date and total, and a dash for what remains of a contract with no value",
-  "expectedResult" : "The report of the item holding a contract with no value, once a payment of 60 is approved, lists the contract's table with one payment, yesterday's date, 60.00 and a dash for what remains",
+  "expectedResult" : "The report of the item holding a contract with no value, once payments of 60 and 40 are approved, lists the contract's table with two payments, yesterday's date, 100.00 and a dash for what remains",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 15-12-2026 At 05:19:51 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 15-12-2026 At 05:40:59 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:55:51 [Asia/Riyadh]",
   "module" : "UC-053",
   "testData" : "",
   "preConditions" : ""
