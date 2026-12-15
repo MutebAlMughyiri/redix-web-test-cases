@@ -1,0 +1,19 @@
+{
+  "order" : "zzd",
+  "description" : "A person's panel and actions are refused by their addresses for someone not in the project, an unknown action, Edit or Disable without their permission, and a role renamed without Name roles",
+  "expectedResult" : "As the manager, the panel and Disable of someone not in the project answer 404, and an unknown action 404; a member who only sees users asking Edit answers 404 and Disable 403; a member who may edit users but not name roles, changing the role name, answers 403 and the role stays unnamed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-007"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:05:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:05:00 [Asia/Riyadh]",
+  "module" : "UC-007",
+  "testData" : "",
+  "preConditions" : ""
+}
