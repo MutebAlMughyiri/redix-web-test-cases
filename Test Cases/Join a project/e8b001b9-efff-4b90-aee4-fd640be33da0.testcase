@@ -1,0 +1,17 @@
+{
+  "order" : "zzbn",
+  "description" : "A join approved with a role name past fifty characters is refused, the person still waiting",
+  "expectedResult" : "Approving a join request by its address with a role name of 51 characters answers the request's page with the words of an invalid role name, and the request still waits",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-075, redix-api #202, #141 batch 3",
+  "groups" : [ "UC-075" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 10:05:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 10:05:00 [Asia/Riyadh]",
+  "module" : "UC-075",
+  "testData" : "",
+  "preConditions" : ""
+}

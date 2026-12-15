@@ -1,0 +1,17 @@
+{
+  "order" : "zzpnnnnn",
+  "description" : "A contract's value, unit price or quantity typed that is no number is refused with its words",
+  "expectedResult" : "Edit sending a contract's value, its unit price or its quantity as letters is refused, each with its own words, as the app's dialog refuses it before sending",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-020, redix-api #197, #141 batch 3",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 10:05:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 10:05:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

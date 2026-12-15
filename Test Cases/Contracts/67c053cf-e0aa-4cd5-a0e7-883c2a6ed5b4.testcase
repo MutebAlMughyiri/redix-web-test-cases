@@ -1,0 +1,17 @@
+{
+  "order" : "zzpnnnn",
+  "description" : "A finished project's contract is not disabled, saying the project is finished",
+  "expectedResult" : "Disabling a contract by its address once its project is finished answers saying the project is finished, and the contract stays active",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-020, AC-04.1, #141 batch 3",
+  "groups" : [ "UC-020" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 10:05:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 10:05:00 [Asia/Riyadh]",
+  "module" : "UC-020",
+  "testData" : "",
+  "preConditions" : ""
+}

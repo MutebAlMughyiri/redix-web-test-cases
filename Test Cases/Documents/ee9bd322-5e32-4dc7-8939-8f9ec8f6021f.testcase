@@ -1,0 +1,17 @@
+{
+  "order" : "vn",
+  "description" : "A finished project's document is not removed, saying the project is finished",
+  "expectedResult" : "Removing a document by its address once its project is finished answers the panel saying the project is finished, and the document stays",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-064, AC-04.1, #141 batch 3",
+  "groups" : [ "UC-064" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 10:05:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 10:05:00 [Asia/Riyadh]",
+  "module" : "UC-064",
+  "testData" : "",
+  "preConditions" : ""
+}
