@@ -1,0 +1,19 @@
+{
+  "order" : "r",
+  "description" : "Edit changes a supplier's name from its panel, and a name left blank is refused with its words",
+  "expectedResult" : "Edit on Cement Co's panel opens its form holding Cement Co; saved as Cement Company, the panel and the list say Cement Company; an edit posted with no name answers saying the name is invalid, and the supplier keeps its name",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-017"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:50:00 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}

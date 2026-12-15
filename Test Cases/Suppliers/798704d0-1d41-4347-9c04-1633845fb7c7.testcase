@@ -1,0 +1,19 @@
+{
+  "order" : "t",
+  "description" : "A supplier the project does not hold, an action there is none of, New supplier without its permission and an action without its permission are refused by their addresses",
+  "expectedResult" : "As the manager, the panel and Disable of a supplier id the project does not hold answer 404, and an unknown action answers 404; as a member without the supplier permissions, New supplier answers 404 and Disable 403; Cement Co stays enabled",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-017"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:50:00 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}
