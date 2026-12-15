@@ -1,0 +1,19 @@
+{
+  "order" : "zzzzzf",
+  "description" : "Show more after an entry the project does not hold, and Show more and the count outside a project, are refused by their addresses",
+  "expectedResult" : "As the manager, Show more after an entry id the project does not hold answers 404; as a person in no project, Show more and the count answer 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-028"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-028",
+  "testData" : "",
+  "preConditions" : ""
+}

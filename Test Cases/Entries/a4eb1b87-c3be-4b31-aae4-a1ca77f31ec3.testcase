@@ -1,0 +1,19 @@
+{
+  "order" : "zzzzzg",
+  "description" : "An entry's action is refused by its address: one there is none of, one without its permission, an entry the project does not hold, a description too long, and any action once the project is finished",
+  "expectedResult" : "A member without Approve entries approving answers 403; an unknown action answers 404; sending or approving an entry id the project does not hold says the entry is unknown; a description one letter past the limit says it is invalid; once the project is finished, approving says the project is finished",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-022"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

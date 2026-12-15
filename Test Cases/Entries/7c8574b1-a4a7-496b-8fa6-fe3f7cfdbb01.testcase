@@ -1,7 +1,7 @@
 {
   "order" : "zzzzzd",
-  "description" : "A payment on a contract of no value draws its bar full, and an amount that is no number is refused by its address",
-  "expectedResult" : "On a contract table of value 0, Add entry's contract bar is full (100); an entry posted with the amount abc answers the form saying the amount is invalid",
+  "description" : "A payment on a contract of no value says its value is not set and draws no bar, and an amount that is no number is refused by its address",
+  "expectedResult" : "On a contract table of value 0, Add entry says the contract's value is not set and shows neither what remains nor a bar; an entry posted with the amount abc answers the form saying the amount is invalid",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
