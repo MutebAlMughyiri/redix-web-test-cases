@@ -1,0 +1,19 @@
+{
+  "order" : "zz",
+  "description" : "A rejected request to join, about a project the person may not open, stays on Notifications once opened; one that is not theirs is refused by its address",
+  "expectedResult" : "A newcomer whose request to join was rejected opens the unread rejection on Notifications: Notifications stays in front and the notification is no longer unread; opening a notification id that is not theirs answers 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-036"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 08:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 08:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
