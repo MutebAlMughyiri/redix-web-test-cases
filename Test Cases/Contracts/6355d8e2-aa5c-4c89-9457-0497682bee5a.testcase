@@ -1,0 +1,17 @@
+{
+  "order" : "zzpnnn",
+  "description" : "Change of a contract payment made outside the contract opens with it outside",
+  "expectedResult" : "Change of a waiting payment of a contract, made outside the contract, fills the form with Outside the contract chosen, not Inside, as the entry was recorded",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-033, UC-020, D2, #141 batch 3",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 09:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 09:25:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}
