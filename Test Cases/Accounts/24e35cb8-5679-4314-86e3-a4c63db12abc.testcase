@@ -1,0 +1,19 @@
+{
+  "order" : "zh",
+  "description" : "Update the actual balances opens on the balances last counted, skips a field left empty, and says why a count of nothing or of no number is refused",
+  "expectedResult" : "After a check counting the bank at 150, Update the actual balances opens with the bank at 150; a count posted with every field empty says nothing was counted, one with abc says the amount is invalid; saved with Safe left empty, Accounts comes to the front",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-015"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:25:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}

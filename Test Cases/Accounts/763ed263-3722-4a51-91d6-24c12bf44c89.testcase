@@ -1,0 +1,19 @@
+{
+  "order" : "zi",
+  "description" : "Updating the actual balances is refused by its address for whoever may not update them",
+  "expectedResult" : "For a member without Reconcile accounts, the count's tab says what it needs, its figures answer 404, saving answers 403, and New account answers 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #141 batch 3",
+  "groups" : [
+    "UC-015"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 07:25:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 07:25:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
