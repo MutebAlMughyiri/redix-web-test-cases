@@ -1,0 +1,17 @@
+{
+  "order" : "zzdn",
+  "description" : "New user with the email of someone already in the project is refused with its words",
+  "expectedResult" : "New user given the email of a person the project already holds keeps the form and says, in the app's words, that they are already in the project",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-007, #141 batch 3",
+  "groups" : [ "UC-007" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 11:55:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 11:55:00 [Asia/Riyadh]",
+  "module" : "UC-007",
+  "testData" : "",
+  "preConditions" : ""
+}

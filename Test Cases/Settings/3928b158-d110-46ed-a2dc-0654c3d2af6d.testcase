@@ -1,0 +1,17 @@
+{
+  "order" : "sn",
+  "description" : "My email changed with the code sent is kept, and Settings shows it",
+  "expectedResult" : "My email given the new address and the code sent to it keeps the address, and Settings' email line shows it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-010, #141 batch 3",
+  "groups" : [ "UC-010" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 11:55:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 11:55:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}

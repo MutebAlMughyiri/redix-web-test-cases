@@ -1,7 +1,7 @@
 {
   "order" : "zz",
   "description" : "Registered projects, its decisions and Reject's sheet are refused to whoever may not approve projects, and an action or a project there is none of is not found",
-  "expectedResult" : "For a project's manager the tab says it needs approving projects, Reject's sheet answers 404 and Approve 403; for the admin an action there is none of, a project not waiting and an id that is none answer 404, and the project still waits",
+  "expectedResult" : "For a project's manager the tab says it needs approving projects, Reject's sheet answers 404 and Approve 403; for the admin an action there is none of, a project not waiting and an id that is none answer 404, as does Reject's sheet of a project not waiting, and the project still waits",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 15-12-2026 At 03:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 15-12-2026 At 03:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 11:55:00 [Asia/Riyadh]",
   "module" : "UC-006",
   "testData" : "",
   "preConditions" : ""

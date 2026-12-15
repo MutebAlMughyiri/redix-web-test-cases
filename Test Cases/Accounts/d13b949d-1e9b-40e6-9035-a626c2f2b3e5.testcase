@@ -1,0 +1,17 @@
+{
+  "order" : "zinn",
+  "description" : "A transfer moves the amount between two accounts, and Accounts shows both",
+  "expectedResult" : "Transfer of 40 from the bank holding 100 to a new account closes the panel and Accounts shows the bank at 60.00 and the new account at 40.00",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-015, #141 batch 3",
+  "groups" : [ "UC-015" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 11:55:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 11:55:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
