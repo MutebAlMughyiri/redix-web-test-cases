@@ -1,0 +1,17 @@
+{
+  "order" : "zin",
+  "description" : "Updating the actual balances needs every table, as its tab says",
+  "expectedResult" : "A member who may update the actual balances but does not see every table opens Update the actual balances to the reason alone: it needs every table (FR-24)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-041, FR-24, #141 batch 3",
+  "groups" : [ "UC-041" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-041",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "qnn",
+  "description" : "A reason typed is the rejection's reason, over a quick one chosen",
+  "expectedResult" : "Rejecting with a quick reason chosen and a reason typed sends the entry back with the reason typed, as the app's reason sheet does",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-032, #141 batch 3",
+  "groups" : [ "UC-032" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}

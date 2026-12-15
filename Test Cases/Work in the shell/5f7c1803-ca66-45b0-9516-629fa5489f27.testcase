@@ -1,7 +1,7 @@
 {
   "order" : "zhb",
-  "description" : "A language or a look there is none of is not found, and a tab or a project asked with no session answers the sign-in form",
-  "expectedResult" : "GET /language/{language} and GET /theme/{theme} answer 404 for a language or a look the web has none of; with no session, opening a tab or choosing a project answers the sign-in form in the whole shell (redix-api #161 R5, R11)",
+  "description" : "A language, a look or a list's columns there is none of is not found, and a tab, a project or a change asked with no session answers the sign-in form",
+  "expectedResult" : "GET /language/{language} and GET /theme/{theme} answer 404 for a language or a look the web has none of, and POST /columns/{list} for a list with no choice of columns; with no session, opening a tab, choosing a project or changing a column answers the sign-in form in the whole shell (redix-api #161 R5, R11)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
   "module" : "#161",
   "testData" : "",
   "preConditions" : ""

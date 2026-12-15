@@ -1,0 +1,17 @@
+{
+  "order" : "qn",
+  "description" : "The approval history narrows to a kind of entry",
+  "expectedResult" : "With its search open, the approval history's kind filter offers purchases and contractor payments; contractor payments leaves no line of a project whose approved entries are purchases, and purchases brings the line back, its kind said on the filter's button (redix-api #183)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-032, redix-api #183, #141 batch 3",
+  "groups" : [ "UC-032" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}
