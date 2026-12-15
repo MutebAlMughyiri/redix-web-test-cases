@@ -6,9 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "redix-api #141 batch 3",
-  "groups" : [
-    "UC-006"
-  ],
+  "groups" : [ "UC-006" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 15-12-2026 At 06:55:00 [Asia/Riyadh]",
