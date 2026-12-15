@@ -1,0 +1,17 @@
+{
+  "order" : "zo",
+  "description" : "A column there is none of, or an action its address does not fit, is not found",
+  "expectedResult" : "A column's details, popup and change answer 404 for a column the project has none of; adding to a column that exists, or editing New column, answers 404 and changes nothing",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-013, redix-api #208 R3, #141 batch 3",
+  "groups" : [ "UC-013" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "module" : "UC-013",
+  "testData" : "",
+  "preConditions" : ""
+}

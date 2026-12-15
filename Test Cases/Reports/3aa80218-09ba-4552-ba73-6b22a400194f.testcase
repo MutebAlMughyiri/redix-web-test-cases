@@ -1,0 +1,17 @@
+{
+  "order" : "x",
+  "description" : "A report file of a kind, a format or a report there is none of is not found, and none outside a project",
+  "expectedResult" : "A report file's address answers 404 for a kind other than an item's or a contract's (findings row 388), a format other than pdf or xlsx, an item the project has none of and a periodic report not issued; whoever works in no project gets 404 for the project's item report file that its manager downloads",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-053, findings rows 388 and 527, redix-api #141 batch 3",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "q",
+  "description" : "Show more adds the next page of a full history, keeping its kind, and a history the person may not read is not found",
+  "expectedResult" : "A history narrowed to a kind shows a full page, the config value pageSize, with Show more under it; Show more adds the next page of the same kind after the last line (redix-api #212 R7). Its address answers 404 to a member without the history's permission and to whoever works in no project",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-069, redix-api #212 R7, #141 batch 3",
+  "groups" : [ "UC-069" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "module" : "UC-069",
+  "testData" : "",
+  "preConditions" : ""
+}

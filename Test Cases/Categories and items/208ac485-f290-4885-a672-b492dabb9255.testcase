@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzac",
+  "description" : "A table there is none of, or an action its address does not fit, is not found, and a change without its permission is refused",
+  "expectedResult" : "An item's table popup and change answer 404 for a table the item has none of; adding to a table that exists, or editing a new table, answers 404; a member who sees the structure but may not add tables is answered 403 (redix-api #208 R3)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-012, redix-api #208 R3, #141 batch 3",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 04:40:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
