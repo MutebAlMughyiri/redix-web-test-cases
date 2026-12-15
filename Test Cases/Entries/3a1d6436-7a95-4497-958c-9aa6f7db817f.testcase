@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzgnnn",
+  "description" : "A member taking away another one's entry by its address is told it is not theirs",
+  "expectedResult" : "A member who may not delete entries, removing the manager's entry by its address, is answered the entry's panel saying, in the app's words, it is not theirs, and the entry stays",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-033, redix-api #208, #141 batch 3",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 15-12-2026 At 12:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 12:20:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

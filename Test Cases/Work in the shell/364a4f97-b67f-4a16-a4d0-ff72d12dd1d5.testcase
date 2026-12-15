@@ -1,7 +1,7 @@
 {
   "order" : "zhbn",
   "description" : "A member without a form's permission is refused it by its address",
-  "expectedResult" : "A member holding what every member holds is answered 403 by approving entries, moving money, adding a person and issuing a report, and 404 by the transfer's panel, as the gray controls say (redix-api #208 R3)",
+  "expectedResult" : "A member holding what every member holds is answered 403 by approving entries, moving money, adding a person, issuing a report and previewing an archive to retrieve, and 404 by the transfer's panel, as the gray controls say (redix-api #208 R3)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Tuesday 15-12-2026 At 06:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 15-12-2026 At 12:20:00 [Asia/Riyadh]",
   "module" : "#208",
   "testData" : "",
   "preConditions" : ""
