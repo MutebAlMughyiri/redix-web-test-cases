@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzgnnnnno",
+  "description" : "Add entry ticks no account of two a method pays from, and the only one when it pays from one",
+  "expectedResult" : "A method paying from Bank and Site safe leaves both unticked, so the person picks one, as the app's chosenAccountIn does; a method paying from Site safe alone ticks it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-022, redix-api #225 row 592",
+  "groups" : [ "UC-022" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 16:57:55 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 16:57:55 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}

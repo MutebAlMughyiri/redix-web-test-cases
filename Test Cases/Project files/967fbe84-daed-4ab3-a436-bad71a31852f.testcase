@@ -1,0 +1,17 @@
+{
+  "order" : "zlno",
+  "description" : "Archive and Retrieve stand gray saying they need every table once a table is unticked for the person",
+  "expectedResult" : "Someone holding ArchiveProject and RetrieveProject finds Retrieve enabled; once a table is unticked for them, More info's Archive and Retrieve stand gray saying «يحتاج رؤية كل الجداول», and the archive's address answers 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-073 R18, redix-api #225 row 585",
+  "groups" : [ "UC-073" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 16:57:31 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 16:57:31 [Asia/Riyadh]",
+  "module" : "UC-073",
+  "testData" : "",
+  "preConditions" : ""
+}

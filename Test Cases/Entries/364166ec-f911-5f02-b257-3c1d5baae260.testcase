@@ -1,7 +1,7 @@
 {
   "order" : "zzzznm",
   "description" : "An entry says whether its amount is added or taken out, and none is chosen to begin with",
-  "expectedResult" : "Neither choice is taken on a new entry, and sending it in a table that requires the movement type says a required column is missing, keeping what was typed (redix-api #211 D2)",
+  "expectedResult" : "Neither choice is taken on a new entry, and sending it in a table that requires the movement type is stopped by the browser, keeping what was typed (redix-api #211 D2, #225 row 593)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 04-12-2026 At 04:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 11-12-2026 At 18:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 17:07:25 [Asia/Riyadh]",
   "module" : "UC-022",
   "testData" : "",
   "preConditions" : ""

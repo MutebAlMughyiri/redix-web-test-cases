@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzaco",
+  "description" : "The search keeps a main category whose name holds it, an empty one too, whichever way its Arabic is spelled",
+  "expectedResult" : "A new empty main category «أعمال الموقع» shows when «اعمال» is searched, as every grouped search keeps a group whose name holds the text; a new item «إنارة» shows when «انارة» is searched, the alef and the taa marbuta read alike (FR-43)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-012, FR-43, redix-api #225 rows 590 and 596",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 16:56:49 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 16:56:49 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

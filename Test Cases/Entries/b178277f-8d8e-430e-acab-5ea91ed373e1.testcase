@@ -1,7 +1,7 @@
 {
   "order" : "zzzznt",
   "description" : "Another persons entry asks manage any entry beside describe entries before Edit description works",
-  "expectedResult" : "A person holding «وصف القيود» but not «إدارة أي قيد» opens the manager's approved entry: «تعديل الوصف» is disabled and its title says it needs «إدارة أي قيد», as the API decides (findings row 525)",
+  "expectedResult" : "A person holding «وصف القيود» but not «إدارة أي قيد» opens the manager's approved entry: «تعديل الوصف» is disabled and its title gives the API's refusal, the words of notYourEntry, as Remove's gray title does (findings row 525, redix-api #225 row 595)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Saturday 12-12-2026 At 19:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 17:13:31 [Asia/Riyadh]",
   "module" : "UC-033",
   "testData" : "",
   "preConditions" : ""
