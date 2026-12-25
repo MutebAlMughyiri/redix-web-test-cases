@@ -1,0 +1,19 @@
+{
+  "order" : "n",
+  "description" : "Issue says no balances were saved yet while none were",
+  "expectedResult" : "With no balances saved, Issue's question says no reconciliation was done yet",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 25 Dec 2026",
+  "groups" : [
+    "UC-053"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Friday 25-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Friday 25-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
