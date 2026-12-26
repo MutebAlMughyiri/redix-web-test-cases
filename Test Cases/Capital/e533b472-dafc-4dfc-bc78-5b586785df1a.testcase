@@ -1,0 +1,17 @@
+{
+  "order" : "pq",
+  "description" : "The capital's and the distributions' tabs stand gray without seePartnersEquity and open with it",
+  "expectedResult" : "For a member holding nothing, both side menu items are gray, titled with what seePartnersEquity is; with seePartnersEquity and seeItemReports, رأس المال's tab opens",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #226 D9",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 08:00:51 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 08:00:51 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}

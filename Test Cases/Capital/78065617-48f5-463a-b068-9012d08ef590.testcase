@@ -1,0 +1,17 @@
+{
+  "order" : "pr",
+  "description" : "The home shows the partners' equity under the revenue: the capital, the net profit and the distributions",
+  "expectedResult" : "With an expense of 100, 800 put into رأس المال and 50 taken out of توزيعات الأرباح, the home's «حقوق الشركاء» shows 800.00, (100.00) and (50.00)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #226 R4 D7",
+  "groups" : [ "UC-049" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 08:00:51 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 08:08:43 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}

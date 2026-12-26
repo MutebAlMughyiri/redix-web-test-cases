@@ -1,0 +1,17 @@
+{
+  "order" : "pp",
+  "description" : "A partner's table of the distributions names their capital table on New table, and its tab shows their lines, overdrawn below zero",
+  "expectedResult" : "New table on توزيعات الأرباح offers «جدول رأس المال», and the table saved names Partner A; with 900 put in and 1000 taken out, its tab lists their table, which shows capital 900.00, share 100.0000000000%, profit rate 0.0000000000%, profit 0.00, due 900.00 and remaining (100.00) with the overdrawn alert, the withdrawal approved all the same",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #226 D2 D3 D14 A7",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 08:00:51 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 08:08:43 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}
