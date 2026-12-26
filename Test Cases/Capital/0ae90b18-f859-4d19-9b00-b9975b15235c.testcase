@@ -1,0 +1,17 @@
+{
+  "order" : "psn",
+  "description" : "A partner's table of the distributions shows its capital table on its Edit, and another chosen there is kept",
+  "expectedResult" : "The table's popup shows «جدول رأس المال» with its own capital table chosen; another chosen and saved is the one chosen when the popup opens again",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 26 Dec 2026",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}
