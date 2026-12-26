@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzaconn",
+  "description" : "An item's Delete is gray while it holds a table, on a built-in item, and without its permission",
+  "expectedResult" : "An empty item's Delete is enabled; an item holding a table shows it gray with «احذف جداوله أولًا.», «رأس المال» with «لا يتغيّر البند المدمج إلا بجداوله.», and someone without «حذف البنود» with «يحتاج صلاحية «حذف البنود»»",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 26 Dec 2026, #226 G2, redix-api #208 R1",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}

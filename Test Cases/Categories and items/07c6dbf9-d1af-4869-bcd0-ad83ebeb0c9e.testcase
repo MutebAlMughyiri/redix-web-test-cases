@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzacon",
+  "description" : "An item holding no table is deleted from its ⋮, asked first, and Cancel keeps it",
+  "expectedResult" : "Delete in the item's ⋮ asks «حذفه؟» in the popup; Cancel closes it with the item still on Items; Delete removes the item from Items",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 26 Dec 2026",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 23:50:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
