@@ -1,6 +1,6 @@
 {
   "order" : "s",
-  "description" : "The welcome opens the project's Home",
+  "description" : "UC-077 R3: the bell welcomes a person added to a project, and opening it brings the project's Home in front",
   "expectedResult" : "A person the manager added signs in on the web: Notifications holds «أُضفت إلى المشروع…», and opening it brings the project's Home in front (redix-api #124 R3)",
   "status" : "PENDING",
   "steps" : [],
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
   "module" : "UC-077",
   "testData" : "",
   "preConditions" : ""
