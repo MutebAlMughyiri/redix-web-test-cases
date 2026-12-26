@@ -1,0 +1,17 @@
+{
+  "order" : "psnn",
+  "description" : "An English reader finds a built-in item named in English on an entry's row, in History and in its report",
+  "expectedResult" : "In English the entry's row says Partner A (Capital) and never «رأس المال», History's lines say Capital and never «رأس المال», and Capital's report totals 500.00",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 26 Dec 2026, findings row 660",
+  "groups" : [ "UC-016" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 00:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 00:40:00 [Asia/Riyadh]",
+  "module" : "UC-016",
+  "testData" : "",
+  "preConditions" : ""
+}
