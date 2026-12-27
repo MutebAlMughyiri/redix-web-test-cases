@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzzzzzzzzc",
+  "description" : "«تراجع» stays gray saying the permission it needs for whoever may remove an approved entry but not restore it",
+  "expectedResult" : "«تراجع» is disabled, titled «يحتاج صلاحية «استعادة القيود المحذوفة»», and the entry stays removed",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 608",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 05:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 05:15:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}
