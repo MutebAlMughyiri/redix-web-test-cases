@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzaconnn",
+  "description" : "An items tables move for whoever edits tables and stay put for whoever edits items alone",
+  "expectedResult" : "On Items, an item's table chips can be dragged by someone holding «تعديل الجداول», and cannot by someone holding «تعديل البنود» alone",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 27 Dec 2026, findings row 670: reordering an item's tables asks «تعديل الجداول»",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 19:18:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 19:18:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
