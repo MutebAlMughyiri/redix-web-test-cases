@@ -1,0 +1,17 @@
+{
+  "order" : "zinnnnn",
+  "description" : "Transfer, with two active accounts, works and carries no reason",
+  "expectedResult" : "Accounts with two active accounts: Transfer is enabled with no title and opens the transfer form",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #225 row 598: a gray control says why (the owner, 27 Dec 2026)",
+  "groups" : [ "UC-015" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 04:20:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
