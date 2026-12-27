@@ -1,0 +1,17 @@
+{
+  "order" : "zzdnn",
+  "description" : "Read projects tick on a persons Permissions takes them out for whoever removes users, gray for whoever only grants permissions",
+  "expectedResult" : "On a person's Permissions, «قراءة المشروع» is gray, saying it needs «إزالة المستخدمين», for someone holding «منح الصلاحيات وسحبها» alone, whose other ticks work; for someone holding «إزالة المستخدمين» alone the other ticks are gray, and unticking «قراءة المشروع» takes the person out of Users",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner 27 Dec 2026, findings row 669: taking a person out asks «إزالة المستخدمين»",
+  "groups" : [ "UC-008" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 19:37:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 19:37:00 [Asia/Riyadh]",
+  "module" : "UC-008",
+  "testData" : "",
+  "preConditions" : ""
+}
