@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzaconnnnn",
+  "description" : "A sides lines move for whoever edits categories and a categorys items for whoever edits items",
+  "expectedResult" : "On Items, for someone holding «تعديل التصنيفات» alone, a main category and an item standing alone are draggable and an item in a category is not; for someone holding «تعديل البنود» alone, an item in a category is draggable and a main category and an item standing alone are not",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "Findings row 675: a side's lines move under «تعديل التصنيفات», a category's items under «تعديل البنود»",
+  "groups" : [ "UC-012" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 20:10:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 20:10:00 [Asia/Riyadh]",
+  "module" : "UC-012",
+  "testData" : "",
+  "preConditions" : ""
+}
