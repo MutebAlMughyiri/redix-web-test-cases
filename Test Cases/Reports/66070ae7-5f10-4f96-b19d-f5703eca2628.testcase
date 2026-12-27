@@ -1,0 +1,17 @@
+{
+  "order" : "xs",
+  "description" : "In a finished project every report page's Add entry stands gray saying the project is finished",
+  "expectedResult" : "The capital's and the expenses' «إضافة قيد» are gray, their reason that the project is finished",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, redix-api #228 R12",
+  "groups" : [ "UC-050" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

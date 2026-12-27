@@ -1,0 +1,17 @@
+{
+  "order" : "xr",
+  "description" : "The expenses' Add entry opens on the first expense table its caller may enter into",
+  "expectedResult" : "Add entry opens with the first expense table chosen, as the entry tables list it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, redix-api #228 R13",
+  "groups" : [ "UC-050" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

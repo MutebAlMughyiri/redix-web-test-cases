@@ -1,0 +1,17 @@
+{
+  "order" : "xp",
+  "description" : "A partner's own page opens Add entry on that partner's table",
+  "expectedResult" : "On Partner B's page «إضافة قيد» opens Add entry on Partner B's table, and the list still offers Partner A's",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, redix-api #228 R7",
+  "groups" : [ "UC-050" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

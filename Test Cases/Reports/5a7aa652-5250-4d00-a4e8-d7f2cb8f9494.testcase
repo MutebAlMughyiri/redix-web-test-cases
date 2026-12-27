@@ -1,0 +1,17 @@
+{
+  "order" : "xo",
+  "description" : "The capital's page has one Add entry at its top, none in its rows, opening on the first partner's table with the list whole",
+  "expectedResult" : "«إضافة قيد» stands once in the page's head and in no row; it opens Add entry on Partner A's table of «رأس المال», and the list still offers Partner B's table and the expense tables",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, redix-api #228 R7",
+  "groups" : [ "UC-050" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

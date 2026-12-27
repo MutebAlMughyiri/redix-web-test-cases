@@ -1,0 +1,17 @@
+{
+  "order" : "xt",
+  "description" : "With the first partner's table unticked for them, a person's Add entry on the capital opens on the second",
+  "expectedResult" : "Add entry opens on Partner B's table, the first of the capital's that the person sees",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, redix-api #228 R11, #106",
+  "groups" : [ "UC-050" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

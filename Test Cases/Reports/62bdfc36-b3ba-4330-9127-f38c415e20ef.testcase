@@ -1,0 +1,17 @@
+{
+  "order" : "xq",
+  "description" : "Without recordPartnersEquity the capital's Add entry stands gray with the permission it needs, while the expenses' opens",
+  "expectedResult" : "The capital's «إضافة قيد» is gray, its reason «يحتاج صلاحية» and the permission's name; the expenses' is active",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, redix-api #228 R11",
+  "groups" : [ "UC-050" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}
