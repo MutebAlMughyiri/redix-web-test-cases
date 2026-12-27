@@ -1,18 +1,18 @@
 {
   "order" : "n",
-  "description" : "Issue says when the balances it carries were saved, with their total",
-  "expectedResult" : "After the bank's actual balance of 150 is saved today, Issue's question says today's date and 150.00",
+  "description" : "Issue says the difference the latest count found and its day",
+  "expectedResult" : "With an approved expense of 100 and the bank's actual balance of 150 saved today, Issue's question says today's date and the difference, 250.00",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
-  "reference" : "The owner, 25 Dec 2026",
+  "reference" : "The owner, 25 Dec 2026; #227",
   "groups" : [
     "UC-053"
   ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Friday 25-12-2026 At 05:30:00 [Asia/Riyadh]",
-  "updatedAt" : "Friday 25-12-2026 At 05:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
   "module" : "UC-053",
   "testData" : "",
   "preConditions" : ""

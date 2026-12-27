@@ -1,0 +1,17 @@
+{
+  "order" : "xnnn",
+  "description" : "A periodic report shows each account as the approved entries say, their total, and the difference the latest count found on its day",
+  "expectedResult" : "With an approved expense of 100 and the bank counted at 150, the issued report shows the bank at (100.00), «إجمالي الحسابات» at (100.00), and «فرق المطابقة (the count's day)» at 250.00",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-053, #227 D1, D3",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Sunday 27-12-2026 At 21:50:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
