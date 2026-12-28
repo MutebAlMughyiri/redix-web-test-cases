@@ -1,0 +1,19 @@
+{
+  "order" : "zzcn",
+  "description" : "More info's «تفعيل البيع» stands gray without editProject, saying why",
+  "expectedResult" : "Without editProject the switch shows its state, cannot be changed, and its hint names the permission; the API refuses the change too",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-006, redix-api #229 G1",
+  "groups" : [
+    "UC-006"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

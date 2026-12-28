@@ -1,0 +1,19 @@
+{
+  "order" : "zhbnnm",
+  "description" : "Once signed in, the version stands in the status bar's middle, between the host and My account, and no longer at the foot of Settings",
+  "expectedResult" : "After sign-in the status bar shows the version halfway between the host and «حسابي», the top bar shows none, and Settings' list ends without it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "#161, findings row 322, the owner 28 Dec 2026",
+  "groups" : [
+    "#161"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

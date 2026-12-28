@@ -1,16 +1,18 @@
 {
   "order" : "o",
-  "description" : "Revenue and Expenses show their categories side by side, and neither side folds",
-  "expectedResult" : "Both sides show their categories at once, a click on a side folds neither, and the home stands in the middle of the page",
+  "description" : "Revenue and Expenses stand side by side, each opening its categories by its arrow, one side at a time",
+  "expectedResult" : "Both boxes stand side by side, folded, each with its arrow; a side's arrow opens its categories and closes the other side, a second press folds it again, and the home stands in the middle of the page",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
-  "reference" : "UC-049, redix-api findings row 310",
-  "groups" : [ "UC-049" ],
+  "reference" : "UC-049, redix-api #229 G8 (the owner, 28 Dec 2026), in place of findings row 310",
+  "groups" : [
+    "UC-049"
+  ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Saturday 21-11-2026 At 18:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 07-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
   "module" : "UC-049",
   "testData" : "",
   "preConditions" : ""

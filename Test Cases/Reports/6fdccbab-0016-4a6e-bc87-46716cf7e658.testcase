@@ -1,0 +1,19 @@
+{
+  "order" : "xum",
+  "description" : "«المبيعات» in the side menu stands gray without seeRevenue, and with it opens its report, whose Add entry lists its tables",
+  "expectedResult" : "Without seeRevenue «المبيعات» is gray saying why; with it the sales' report opens and its «إضافة قيد» offers only the sales' tables",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, redix-api #229 G14",
+  "groups" : [
+    "UC-050"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}

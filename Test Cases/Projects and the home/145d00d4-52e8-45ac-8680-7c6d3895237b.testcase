@@ -1,0 +1,19 @@
+{
+  "order" : "zdo",
+  "description" : "«المبيعات» in «البيع والربح» opens its report, and stands gray without seeRevenue, saying why",
+  "expectedResult" : "With seeRevenue a press on «المبيعات» opens the sales' report; without it the figure still shows, the line is gray, and its hint names the permission",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-049, redix-api #229 G16 (the owner, 28 Dec 2026)",
+  "groups" : [
+    "UC-049"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "module" : "UC-049",
+  "testData" : "",
+  "preConditions" : ""
+}

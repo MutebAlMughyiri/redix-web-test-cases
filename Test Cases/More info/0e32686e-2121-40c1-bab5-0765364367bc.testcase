@@ -1,0 +1,19 @@
+{
+  "order" : "zzcm",
+  "description" : "More info's «تفعيل البيع», once ticked, shows «البيع والربح» on the home",
+  "expectedResult" : "Ticking «تفعيل البيع» saves it, and the home then shows «البيع والربح»; no figure changes",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-006, redix-api #229 D4, G1, G2",
+  "groups" : [
+    "UC-006"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}

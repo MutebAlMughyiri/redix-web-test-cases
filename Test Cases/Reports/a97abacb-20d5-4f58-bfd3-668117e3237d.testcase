@@ -1,0 +1,19 @@
+{
+  "order" : "xun",
+  "description" : "The revenue's Add entry leaves out «المبيعات»'s tables, which have their own page: with them the only revenue tables, it stands gray",
+  "expectedResult" : "On the revenue page «إضافة قيد» lists no sales table; in a project whose only revenue tables are the sales', it is gray saying why",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-050, redix-api #229 G14",
+  "groups" : [
+    "UC-050"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 07:00:00 [Asia/Riyadh]",
+  "module" : "UC-050",
+  "testData" : "",
+  "preConditions" : ""
+}
