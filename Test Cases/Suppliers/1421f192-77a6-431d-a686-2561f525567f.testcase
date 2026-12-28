@@ -1,0 +1,17 @@
+{
+  "order" : "tn",
+  "description" : "A supplier added by someone who may add but not see suppliers carries no list beside the answer",
+  "expectedResult" : "Someone holding Add supplier alone is answered the supplier's panel with no suppliers' list for the page's content; someone who also sees suppliers gets the list beside it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 694 (redix-api #225)",
+  "groups" : [ "UC-017" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:50:00 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}

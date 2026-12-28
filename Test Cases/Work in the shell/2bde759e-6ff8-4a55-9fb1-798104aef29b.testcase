@@ -1,0 +1,17 @@
+{
+  "order" : "zhbnnmnn",
+  "description" : "A request refused after the page was drawn says why in the status bar, until the next one succeeds",
+  "expectedResult" : "Issue's confirmation pressed after Generate reports was taken shows the status bar's line «لم تعد تملك صلاحية هذا. افتح التبويب من جديد»; Cancel, answered, hides it",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 690 (redix-api #225)",
+  "groups" : [ "#161" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:50:00 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}

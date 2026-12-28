@@ -1,0 +1,17 @@
+{
+  "order" : "zhbnnmn",
+  "description" : "A tab's request works in the tab's own project, whichever project another tab chose since",
+  "expectedResult" : "A manager of two projects at the first's home, the second chosen since by another tab: a supplier added in this tab is the first's; one posted with no tab is the second's",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 28 Dec 2026, findings row 681 (redix-api #225)",
+  "groups" : [ "#161" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 11:50:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 11:50:00 [Asia/Riyadh]",
+  "module" : "#161",
+  "testData" : "",
+  "preConditions" : ""
+}
