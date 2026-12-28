@@ -1,0 +1,17 @@
+{
+  "order" : "m",
+  "description" : "The page lists the period's approved expenses, then how many they are, their total and how many have no file",
+  "expectedResult" : "The page lists the period's approved expenses, then how many they are, their total and how many have no file",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #113",
+  "groups" : [ "redix-app #113" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "redix-app #113",
+  "testData" : "",
+  "preConditions" : ""
+}

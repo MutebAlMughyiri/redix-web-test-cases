@@ -1,0 +1,17 @@
+{
+  "order" : "o",
+  "description" : "An empty period says so and grays both downloads with that reason",
+  "expectedResult" : "An empty period says so and grays both downloads with that reason",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #113",
+  "groups" : [ "redix-app #113" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "redix-app #113",
+  "testData" : "",
+  "preConditions" : ""
+}

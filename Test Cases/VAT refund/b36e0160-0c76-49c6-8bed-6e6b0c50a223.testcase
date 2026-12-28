@@ -1,0 +1,17 @@
+{
+  "order" : "r",
+  "description" : "A period that ends before it starts is stopped by the browser, and past the browser the page refuses it with its reason and grays both downloads",
+  "expectedResult" : "A period that ends before it starts is stopped by the browser, and past the browser the page refuses it with its reason and grays both downloads",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-app #113",
+  "groups" : [ "redix-app #113" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:30:00 [Asia/Riyadh]",
+  "module" : "redix-app #113",
+  "testData" : "",
+  "preConditions" : ""
+}
