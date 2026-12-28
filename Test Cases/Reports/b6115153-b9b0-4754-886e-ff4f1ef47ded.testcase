@@ -1,7 +1,7 @@
 {
   "order" : "xr",
-  "description" : "The expenses' Add entry opens on the first expense table its caller may enter into",
-  "expectedResult" : "Add entry opens with the first expense table chosen, as the entry tables list it",
+  "description" : "The expenses' Add entry opens on the first expense table its caller may enter into, its list the expense tables alone",
+  "expectedResult" : "Add entry starts on the first expense table GET entry-tables offers, and the list holds no table of «رأس المال»",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "MEDIUM",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
-  "updatedAt" : "Monday 28-12-2026 At 01:14:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 03:02:00 [Asia/Riyadh]",
   "module" : "UC-050",
   "testData" : "",
   "preConditions" : ""
