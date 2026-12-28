@@ -1,0 +1,17 @@
+{
+  "order" : "tn",
+  "description" : "Change saved twice from one form saves both times, the form carrying the entry's new last change after each save",
+  "expectedResult" : "A waiting entry of 300 changed to 350 and sent says it was sent; changed again to 375 in the same form and sent, it says it was sent again, and the panel shows 375.00",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-033, the owner, 28 Dec 2026",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}

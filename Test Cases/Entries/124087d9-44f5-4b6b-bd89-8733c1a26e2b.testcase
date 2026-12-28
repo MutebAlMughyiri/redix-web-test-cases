@@ -1,0 +1,17 @@
+{
+  "order" : "to",
+  "description" : "Change saved from a form opened before the entry changed since says so and changes nothing",
+  "expectedResult" : "The form opens on a waiting entry of 300; its manager changes it to 320 through the API; the form's 350 sent says the entry changed since you opened it, and the entry keeps 320",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-033, the owner, 28 Dec 2026",
+  "groups" : [ "UC-033" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 22:44:00 [Asia/Riyadh]",
+  "module" : "UC-033",
+  "testData" : "",
+  "preConditions" : ""
+}
