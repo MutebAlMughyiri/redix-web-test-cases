@@ -1,0 +1,17 @@
+{
+  "order" : "zzc",
+  "description" : "The unread count in the top bar is asked again every minute, counting what was told since without a click (the owner, 28 Dec 2026)",
+  "expectedResult" : "A manager signs in, the count reading 1; a newcomer asks to join the project: the count still reads 1 until a minute passes, then reads 2, with no click",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner, 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

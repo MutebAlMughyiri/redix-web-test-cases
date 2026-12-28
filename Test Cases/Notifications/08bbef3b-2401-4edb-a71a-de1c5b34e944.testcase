@@ -1,0 +1,17 @@
+{
+  "order" : "zzd",
+  "description" : "The count asked every minute never renews a session, so the web's 10 minutes unused still end it: with its access token run out it answers nothing and sets no cookie (decisions, 25 Nov 2026)",
+  "expectedResult" : "GET /notifications/count with the session's refresh cookie alone, no access token, answers 204 with no Set-Cookie",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "decisions, 25 Nov 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
