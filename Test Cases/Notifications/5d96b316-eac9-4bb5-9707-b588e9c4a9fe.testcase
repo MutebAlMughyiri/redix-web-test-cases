@@ -1,0 +1,17 @@
+{
+  "order" : "zzb",
+  "description" : "The welcome says in Notifications only that the person was added, the long text on how to sign in left to its email (the owner, 28 Dec 2026)",
+  "expectedResult" : "A person added to a project signs in on the web and opens Notifications: the welcome row's title reads notifications.addedToProject's words exactly, not notifications.addedToProjectEmail's",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner, 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 16:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
