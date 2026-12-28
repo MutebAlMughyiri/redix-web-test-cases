@@ -1,7 +1,7 @@
 {
   "order" : "s",
-  "description" : "UC-077 R2, R7: Settings' email ticks the welcome until changed, each kind named as the bell names it, and keeps what is ticked",
-  "expectedResult" : "Settings › «البريد الإلكتروني» says «1 مفعّلة» and opens its panel with what it is for, no unproven hint, a tick for each kind named as the bell names it, the welcome ticked; entrySubmitted and entryApproved ticked, the welcome unticked and saved, its line says «2 مفعّلة» and the API keeps the two (redix-api #124 R7)",
+  "description" : "UC-077 R2, R7: Settings' email ticks the welcome and an entry waiting until changed, each kind named as the bell names it, and keeps what is ticked (the owner, 28 Dec 2026)",
+  "expectedResult" : "Settings › «البريد الإلكتروني» says «2 مفعّلة» and opens its panel with what it is for, no unproven hint, a tick for each kind named as the bell names it, the welcome and entrySubmitted ticked, entryApproved not; entrySubmitted unticked, entryApproved ticked and the welcome unticked, then saved, its line says «1 مفعّلة» and the API keeps entryApproved alone (redix-api #124 R7; the owner, 28 Dec 2026)",
   "status" : "PENDING",
   "steps" : [],
   "priority" : "HIGH",
@@ -10,7 +10,7 @@
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Monday 14-12-2026 At 03:00:00 [Asia/Riyadh]",
-  "updatedAt" : "Saturday 26-12-2026 At 22:56:00 [Asia/Riyadh]",
+  "updatedAt" : "Monday 28-12-2026 At 23:45:00 [Asia/Riyadh]",
   "module" : "UC-077",
   "testData" : "",
   "preConditions" : ""
