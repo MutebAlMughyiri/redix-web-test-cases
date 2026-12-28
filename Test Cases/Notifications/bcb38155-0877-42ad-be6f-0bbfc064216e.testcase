@@ -1,0 +1,17 @@
+{
+  "order" : "zzf",
+  "description" : "UC-036: an approved entry removed opens the project's Home for whoever recorded it, the entry read no more",
+  "expectedResult" : "The manager's approved entry of 250 removed by someone holding the removal: its notification names the entry's number and opening it brings the project's Home in front",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

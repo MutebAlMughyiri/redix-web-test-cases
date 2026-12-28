@@ -1,0 +1,17 @@
+{
+  "order" : "zzg",
+  "description" : "UC-036: permissions changed by a manager open My permissions, as the app's notification does",
+  "expectedResult" : "A person given approveEntries by the manager: opening their notification brings My permissions in front",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

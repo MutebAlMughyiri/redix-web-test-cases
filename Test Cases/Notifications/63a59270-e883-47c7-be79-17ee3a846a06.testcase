@@ -1,0 +1,17 @@
+{
+  "order" : "zzh",
+  "description" : "UC-036: a removal from a project, which the person may open no more, stays on Notifications once opened",
+  "expectedResult" : "A person taken out of the project: their removal shows unread, and opening it stays on Notifications, the row read",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "the owner 28 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 01:15:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
