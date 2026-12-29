@@ -1,0 +1,17 @@
+{
+  "order" : "zzi",
+  "description" : "redix-api #232 R1: a notification's link marks nothing when only read, and the page it draws opens the notification by the POST that marks it",
+  "expectedResult" : "Signed in, a GET of a notification's emailed link answers 200 and leaves the notification unread; opening the link in the browser draws the page, which posts to the same address as it loads: the entry it is about opens in the details panel with its reason, and the notification is read",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api #232",
+  "groups" : [ "#232" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Tuesday 29-12-2026 At 13:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Tuesday 29-12-2026 At 13:30:00 [Asia/Riyadh]",
+  "module" : "#232",
+  "testData" : "",
+  "preConditions" : ""
+}
