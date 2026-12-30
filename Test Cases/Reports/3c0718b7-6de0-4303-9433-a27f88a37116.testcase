@@ -1,0 +1,17 @@
+{
+  "order" : "xunnn",
+  "description" : "A report's PDF link stays busy, its ring turning, until the file the API makes has arrived",
+  "expectedResult" : "Report 1's PDF link turns busy (aria-busy, a ring turning before its word) once clicked and stays so until report-1.pdf is downloaded, then is no longer busy, as the app's spinner stays until its file arrives (the owner, 30 Dec 2026, redix-api #232)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-054, redix-api #232",
+  "groups" : [ "UC-054" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 21:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 21:40:00 [Asia/Riyadh]",
+  "module" : "UC-054",
+  "testData" : "",
+  "preConditions" : ""
+}
