@@ -1,0 +1,17 @@
+{
+  "order" : "zzn",
+  "description" : "Scrolling to the end of Registered projects adds the projects after the last one shown",
+  "expectedResult" : "Of more projects waiting for the admin than their number of rows, that many; scrolled to the end, the next ones under them, in the order the API answers them and none twice. The case rejects the projects it registered; no button asks (redix-api #235 R5, R9, R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-006, redix-api #235 R5, R9",
+  "groups" : [ "UC-006" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:28:33 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:28:33 [Asia/Riyadh]",
+  "module" : "UC-006",
+  "testData" : "",
+  "preConditions" : ""
+}
