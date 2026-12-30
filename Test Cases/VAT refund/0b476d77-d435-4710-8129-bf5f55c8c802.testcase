@@ -1,0 +1,17 @@
+{
+  "order" : "s",
+  "description" : "Without its permission VAT refund says what it needs and its downloads are refused, and a download of another kind is not found",
+  "expectedResult" : "A person who only sees the summary is told VAT refund needs See VAT, and the workbook and the files answer 403; as the manager, a download as pdf answers 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-app #113",
+  "groups" : [ "redix-app #113" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "module" : "redix-app #113",
+  "testData" : "",
+  "preConditions" : ""
+}

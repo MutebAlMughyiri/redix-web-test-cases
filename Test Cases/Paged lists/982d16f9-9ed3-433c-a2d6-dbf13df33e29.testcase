@@ -1,0 +1,17 @@
+{
+  "order" : "j",
+  "description" : "Notifications searched holds its page with the matches past a page of others, and the mark keeps the search",
+  "expectedResult" : "With one row at a time and two newer requests to join, searching the project's approval shows its notification, and the mark asks the page after it with the same search",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #235 R5",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

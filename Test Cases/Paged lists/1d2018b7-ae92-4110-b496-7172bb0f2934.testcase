@@ -1,0 +1,17 @@
+{
+  "order" : "k",
+  "description" : "The next page after a row its list no longer holds draws the list again from its first page",
+  "expectedResult" : "For suppliers and notifications, the next page after an id the list does not hold answers the list drawn again from its first page in place of the tab (redix-api #235 D6)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #235 R5",
+  "groups" : [ "UC-017", "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}

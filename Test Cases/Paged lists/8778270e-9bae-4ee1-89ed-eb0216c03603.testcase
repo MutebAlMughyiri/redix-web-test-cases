@@ -1,0 +1,17 @@
+{
+  "order" : "i",
+  "description" : "Notifications shows every notification page after page, in the API's order and none twice",
+  "expectedResult" : "With one row at a time, Notifications shows everything the manager was told, in the API's order, and no mark is left",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #235 R5",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}

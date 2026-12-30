@@ -1,0 +1,17 @@
+{
+  "order" : "l",
+  "description" : "The next page of a list is refused to whoever may not open it, and a list there is none of is not found",
+  "expectedResult" : "A person who only sees the summary is answered 403 for the next page of suppliers, contracts, documents, approvals, reports, join requests and permission requests; a list there is none of answers 404",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #235 R5",
+  "groups" : [ "UC-017", "UC-020", "UC-032", "UC-064" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}

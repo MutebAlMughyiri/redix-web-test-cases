@@ -1,0 +1,17 @@
+{
+  "order" : "b",
+  "description" : "The next page of a searched list keeps its search",
+  "expectedResult" : "With one row at a time, searching « Co» shows Cement Co and Wood Co alone, the second from the next page, and not Steel Works",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #235 R5",
+  "groups" : [ "UC-017" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}
