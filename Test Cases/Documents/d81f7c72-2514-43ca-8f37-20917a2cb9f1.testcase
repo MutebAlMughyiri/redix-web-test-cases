@@ -1,0 +1,17 @@
+{
+  "order" : "vno",
+  "description" : "redix-api #232, the one rule for gzip both ways: a PDF over 1 KB, compressed already, is sent as it is and kept",
+  "expectedResult" : "Add document with a PDF of one page past 2 KB: Save's request carries no Content-Encoding, since a PDF is compressed already, and the panel says the document was saved (the owner, 30 Dec 2026, redix-api #232)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-064, redix-api #232",
+  "groups" : [ "UC-064" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "module" : "UC-064",
+  "testData" : "",
+  "preConditions" : ""
+}

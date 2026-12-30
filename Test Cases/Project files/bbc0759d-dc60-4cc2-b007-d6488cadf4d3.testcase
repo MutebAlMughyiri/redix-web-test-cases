@@ -1,0 +1,17 @@
+{
+  "order" : "zlnq",
+  "description" : "redix-api #232, the one rule for gzip both ways: an upload of 1 KB or less, a small project file, is sent as it is and previewed as before",
+  "expectedResult" : "A project file of no part, under 100 bytes, its whole upload under 1 KB, chosen in Import a file: its preview request carries no Content-Encoding, and the question says there is nothing to add (the owner, 30 Dec 2026, redix-api #232)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-071, redix-api #232",
+  "groups" : [ "UC-071" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 23:00:00 [Asia/Riyadh]",
+  "module" : "UC-071",
+  "testData" : "",
+  "preConditions" : ""
+}
