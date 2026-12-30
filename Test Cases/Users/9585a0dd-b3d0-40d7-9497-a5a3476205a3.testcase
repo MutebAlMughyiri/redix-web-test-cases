@@ -1,0 +1,19 @@
+{
+  "order" : "zzdo",
+  "description" : "Edit renames a person's role for whoever may edit users without Name roles, and Name roles alone cannot",
+  "expectedResult" : "A member who sees users and holds Name roles alone, changing a person's role name by Edit's address, answers 403 and the role stays unnamed; a member who sees users and may edit users, without Name roles, finds the role name in Edit open to typing, saves it, and the person's panel says the new role name (the owner, 31 Dec 2026, redix-api #230)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #230",
+  "groups" : [
+    "UC-007"
+  ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 01:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 01:30:00 [Asia/Riyadh]",
+  "module" : "UC-007",
+  "testData" : "",
+  "preConditions" : ""
+}
