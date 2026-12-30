@@ -1,0 +1,17 @@
+{
+  "order" : "tnnnn",
+  "description" : "The next page of suppliers is refused by its address without SeeSuppliers",
+  "expectedResult" : "Someone in the project without SeeSuppliers asking the next page by its address answers 403; someone holding it answers 200",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-017, redix-api #235 R5, #208 R1",
+  "groups" : [ "UC-017" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 20:41:17 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 20:41:17 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}
