@@ -1,0 +1,17 @@
+{
+  "order" : "tnnnnn",
+  "description" : "The next page after a supplier the project does not hold draws Suppliers again from its first page",
+  "expectedResult" : "The next page asked after a supplier the project does not hold answers the whole page of Suppliers from its first row, in place of the content",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-017, redix-api #235 D6",
+  "groups" : [ "UC-017" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 20:41:17 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 20:41:17 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}

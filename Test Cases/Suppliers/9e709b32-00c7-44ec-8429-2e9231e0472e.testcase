@@ -1,0 +1,17 @@
+{
+  "order" : "tnnn",
+  "description" : "The next page of suppliers keeps the search typed",
+  "expectedResult" : "Of a new manager's number of rows and one more suppliers named Cement, and Steel Co, a search for Cement lists that many; scrolled to the end, the one more under them, and Steel Co never",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-017, redix-api #235 R5, R9",
+  "groups" : [ "UC-017" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 20:41:17 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 20:41:17 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}

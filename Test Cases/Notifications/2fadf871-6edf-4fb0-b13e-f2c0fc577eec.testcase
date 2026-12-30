@@ -1,0 +1,17 @@
+{
+  "order" : "zzin",
+  "description" : "The next page after a notification the person does not have draws Notifications again from its first page",
+  "expectedResult" : "The next page asked after a notification the person does not have answers the whole page of Notifications from its first row, in place of the content",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-036, redix-api #235 D6",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 20:41:17 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 20:41:17 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
