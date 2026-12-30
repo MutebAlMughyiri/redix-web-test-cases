@@ -1,0 +1,17 @@
+{
+  "order" : "zinnnnnn",
+  "description" : "redix-api #232, the one rule for gzip both ways: a form with no file over 1 KB, a transfer with long notes, is sent gzipped and read as before",
+  "expectedResult" : "A transfer of 100 with notes of 980 Arabic letters, well over 1 KB as name=value pairs, is sent with Content-Encoding gzip, and the server reads it: it refuses the amount for the account's balance (transfers.insufficientBalance), not as missing (the owner, 30 Dec 2026, redix-api #232)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-015, redix-api #232",
+  "groups" : [ "UC-015" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 23:20:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 23:20:00 [Asia/Riyadh]",
+  "module" : "UC-015",
+  "testData" : "",
+  "preConditions" : ""
+}
