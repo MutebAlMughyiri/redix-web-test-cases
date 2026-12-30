@@ -1,5 +1,5 @@
 {
-  "order" : "i",
+  "order" : "b",
   "description" : "Notifications shows every notification page after page, in the API's order and none twice",
   "expectedResult" : "With one row at a time, Notifications shows everything the manager was told, in the API's order, and no mark is left",
   "status" : "PENDING",

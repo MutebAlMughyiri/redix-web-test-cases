@@ -1,5 +1,5 @@
 {
-  "order" : "j",
+  "order" : "c",
   "description" : "Notifications searched holds its page with the matches past a page of others, and the mark keeps the search",
   "expectedResult" : "With one row at a time and two newer requests to join, searching the project's approval shows its notification, and the mark asks the page after it with the same search",
   "status" : "PENDING",

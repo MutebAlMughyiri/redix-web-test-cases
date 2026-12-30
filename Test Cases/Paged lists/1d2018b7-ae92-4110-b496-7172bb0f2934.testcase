@@ -1,5 +1,5 @@
 {
-  "order" : "k",
+  "order" : "d",
   "description" : "The next page after a row its list no longer holds draws the list again from its first page",
   "expectedResult" : "For suppliers and notifications, the next page after an id the list does not hold answers the list drawn again from its first page in place of the tab (redix-api #235 D6)",
   "status" : "PENDING",
