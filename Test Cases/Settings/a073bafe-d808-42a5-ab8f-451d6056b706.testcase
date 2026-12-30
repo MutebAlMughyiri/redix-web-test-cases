@@ -1,0 +1,17 @@
+{
+  "order" : "sp",
+  "description" : "Number of rows refuses what is no whole number above zero, in the browser and again on the server",
+  "expectedResult" : "The field refuses 0, -3, 2.5 and nothing before it is sent and takes 12; sent past the browser, 0, -3 and many are refused with users.invalidNumberOfRows in the app's words, and Settings still shows 10 (redix-api #235 R10, #107 R2)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #235 R10, #107 R2",
+  "groups" : [ "UC-010" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:45:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}

@@ -1,0 +1,17 @@
+{
+  "order" : "so",
+  "description" : "Number of rows shows ten for a new person, keeps the number typed, and fifty for a larger one",
+  "expectedResult" : "A new person's Settings shows Number of rows 10, which its form starts from; 25 saved shows 25 at once, and 80 saved shows 50 (the owner, 30 Dec 2026, redix-api #235 R8 to R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api #235 R8, R9, R10, R11",
+  "groups" : [ "UC-010" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 06:45:00 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 06:45:00 [Asia/Riyadh]",
+  "module" : "UC-010",
+  "testData" : "",
+  "preConditions" : ""
+}
