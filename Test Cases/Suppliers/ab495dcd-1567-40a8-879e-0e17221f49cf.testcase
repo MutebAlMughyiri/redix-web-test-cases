@@ -1,0 +1,17 @@
+{
+  "order" : "tnn",
+  "description" : "Scrolling to the end of Suppliers adds the suppliers after the last one shown, and the mark goes once none is left",
+  "expectedResult" : "Of a new manager's number of rows and one more suppliers, the general cash one among them, that many; scrolled to the end, every supplier once, and the mark gone; no button asks (redix-api #235 R5, R9, R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-017, redix-api #235 R5, R9",
+  "groups" : [ "UC-017" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:28:33 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:28:33 [Asia/Riyadh]",
+  "module" : "UC-017",
+  "testData" : "",
+  "preConditions" : ""
+}

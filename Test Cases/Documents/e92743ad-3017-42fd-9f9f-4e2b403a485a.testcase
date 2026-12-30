@@ -1,0 +1,17 @@
+{
+  "order" : "vnn",
+  "description" : "Scrolling to the end of Documents adds the documents after the last one shown under the same group's heading, and the mark goes once none is left",
+  "expectedResult" : "Of a new manager's number of rows and one more documents of one group, that many; scrolled to the end, the oldest under them, the newest still on top, the group's heading said once, and the mark gone; no button asks (redix-api #235 R5, R9, R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-064, redix-api #235 R5, R9",
+  "groups" : [ "UC-064" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:28:33 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:28:33 [Asia/Riyadh]",
+  "module" : "UC-064",
+  "testData" : "",
+  "preConditions" : ""
+}

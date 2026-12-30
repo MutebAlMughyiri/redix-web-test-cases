@@ -1,0 +1,17 @@
+{
+  "order" : "qnnn",
+  "description" : "Scrolling to the end of Approvals adds the entries after the last one shown, and the mark goes once none is left",
+  "expectedResult" : "Of a new manager's number of rows and one more entries waiting, that many; scrolled to the end, the one more under them, the oldest still on top, none twice, and the mark gone; no button asks (redix-api #235 R5, R9, R11)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "UC-032, redix-api #235 R5, R9",
+  "groups" : [ "UC-032" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Wednesday 30-12-2026 At 10:28:33 [Asia/Riyadh]",
+  "updatedAt" : "Wednesday 30-12-2026 At 10:28:33 [Asia/Riyadh]",
+  "module" : "UC-032",
+  "testData" : "",
+  "preConditions" : ""
+}
