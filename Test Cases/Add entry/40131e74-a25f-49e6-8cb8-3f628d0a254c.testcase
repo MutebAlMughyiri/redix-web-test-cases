@@ -1,0 +1,17 @@
+{
+  "order" : "zzzznr",
+  "description" : "Add entry asked to carry an invoice of a table the person no longer sees names no file",
+  "expectedResult" : "A person signed in to the web who opens Add entry carrying an approved entry's invoice by its id sees the invoice's file name while Excavation's table is ticked for them; once their manager unticks it, the same Add entry names no file, as the API's attachment route finds none (redix-api findings rows 496, 747, BR-31)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "redix-api findings row 747",
+  "groups" : [ "UC-022" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 10:40:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 10:40:00 [Asia/Riyadh]",
+  "module" : "UC-022",
+  "testData" : "",
+  "preConditions" : ""
+}
