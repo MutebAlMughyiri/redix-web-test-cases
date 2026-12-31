@@ -6,7 +6,7 @@
   "steps" : [],
   "priority" : "HIGH",
   "reference" : "redix-app #113",
-  "groups" : [ "redix-app #113" ],
+  "groups" : [ "redix-app#113" ],
   "createdBy" : "Owner",
   "updatedBy" : "Owner",
   "createdAt" : "Wednesday 30-12-2026 At 10:24:00 [Asia/Riyadh]",
