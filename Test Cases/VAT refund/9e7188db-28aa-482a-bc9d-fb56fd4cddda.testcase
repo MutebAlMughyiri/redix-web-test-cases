@@ -1,0 +1,17 @@
+{
+  "order" : "t",
+  "description" : "A period longer than two years is stopped by the browser, and past the browser the page refuses it with its reason and grays both downloads",
+  "expectedResult" : "A period longer than two years is stopped by the browser, and past the browser the page refuses it with its reason and grays both downloads",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "The owner, 31 Dec 2026, redix-api #225 row 689",
+  "groups" : [ "redix-app#113" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 06:30:00 [Asia/Riyadh]",
+  "module" : "redix-app #113",
+  "testData" : "",
+  "preConditions" : ""
+}
