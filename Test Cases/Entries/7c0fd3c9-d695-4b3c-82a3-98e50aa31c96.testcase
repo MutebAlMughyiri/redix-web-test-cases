@@ -1,0 +1,17 @@
+{
+  "order" : "zzzzzh",
+  "description" : "A filter written wrong is refused by its address, in the list, its next page and its count, while an empty one narrows nothing (findings row 748)",
+  "expectedResult" : "As the manager, a from or a to not written as 2026-01-31, or a number that is no whole number, answers 400 from the Entries tab, its next page and its count; an empty from, to and number answer 200 (the owner, 31 Dec 2026, findings row 748)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "MEDIUM",
+  "reference" : "redix-api findings row 748",
+  "groups" : [ "UC-028" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 17:19:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 17:19:00 [Asia/Riyadh]",
+  "module" : "UC-028",
+  "testData" : "",
+  "preConditions" : ""
+}
