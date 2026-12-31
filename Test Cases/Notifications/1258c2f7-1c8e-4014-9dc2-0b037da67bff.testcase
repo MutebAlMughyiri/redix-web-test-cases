@@ -1,0 +1,17 @@
+{
+  "order" : "zzio",
+  "description" : "UC-036, the owner 31 Dec 2026: with one project open, the top bar counts what another project of the person's told them, and Notifications names that project, not the open one",
+  "expectedResult" : "On the home of one of a manager's two approved projects, the top bar counts both approvals, 2, and in Notifications the other project's approval names the other project and not the open one",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-036, the owner 31 Dec 2026",
+  "groups" : [ "UC-036" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 09:00:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 09:00:00 [Asia/Riyadh]",
+  "module" : "UC-036",
+  "testData" : "",
+  "preConditions" : ""
+}
