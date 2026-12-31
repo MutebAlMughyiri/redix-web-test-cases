@@ -1,0 +1,17 @@
+{
+  "order" : "vn",
+  "description" : "An item report's row says its value in a date column as the app writes a day",
+  "expectedResult" : "A date column Handover day, ticked in Excavation's table and shown in the reports, holding 2026-01-31 on an approved entry: the item's report has a Handover day column and the entry's row says 31.01.2026 in it, as the app's report writes a day, never 2026-01-31 as it is kept (the web does what the app does, UC-049)",
+  "status" : "PENDING",
+  "steps" : [],
+  "priority" : "HIGH",
+  "reference" : "UC-049",
+  "groups" : [ "UC-053" ],
+  "createdBy" : "Owner",
+  "updatedBy" : "Owner",
+  "createdAt" : "Thursday 31-12-2026 At 18:15:00 [Asia/Riyadh]",
+  "updatedAt" : "Thursday 31-12-2026 At 18:15:00 [Asia/Riyadh]",
+  "module" : "UC-053",
+  "testData" : "",
+  "preConditions" : ""
+}
